@@ -1,0 +1,119 @@
+{
+  "pairs": 20,
+  "words": 40,
+  "recordings": 61,
+  "original_recordings": 61,
+  "playback_copies": 61,
+  "six_requested_removals": "verified in data, credits, metadata and packaged files",
+  "full_word_ipa": "40 practice labels and both game answers; broad /iː/ and /ɪ/ convention",
+  "theme": "dark by default; light toggle; remembered preference and file-page navigation tested",
+  "assets": "all original and MP3 hashes verified against the previously decoded files",
+  "local_links": "passed",
+  "game_model_and_dom": {
+    "modelRounds": 12000,
+    "modelChecks": "passed",
+    "domInteractions": "passed",
+    "renderedBrowserPreview": "passed",
+    "tested": [
+      "pair and voice selection",
+      "stable replay",
+      "one answer per round",
+      "score/streak/reset",
+      "no immediate pair repeat",
+      "word buttons",
+      "recording diamonds",
+      "search",
+      "tab routing",
+      "error handling",
+      "stale playback events",
+      "answer feedback",
+      "comparison playback"
+    ]
+  },
+  "theme_unit_checks": "passed",
+  "browser_checks": {
+    "desktop_dark_and_light": "passed",
+    "credits_layout": "passed",
+    "game_playback_and_scoring": "passed",
+    "phone_iframe_width": 390,
+    "phone_content_viewport": 375,
+    "phone_horizontal_overflow": false,
+    "phone_practice_ipa_labels": 40,
+    "phone_game_ipa_visible": true
+  },
+  "balanced_quiz_layout": {
+    "laptop_viewport_outer_width": 1280,
+    "laptop_content_width": 1265,
+    "laptop_viewport_height": 720,
+    "game_card_height_previous": 476.5,
+    "game_card_height_current": 540,
+    "choices_bottom": 750.890625,
+    "control_row_document_y": 388.890625,
+    "main_control_document_x": 280.5,
+    "control_width": 170.67,
+    "control_height": 108,
+    "controls": [
+      "Play again",
+      "Hear the other one",
+      "Next"
+    ],
+    "colours": [
+      "purple playback",
+      "teal comparison playback",
+      "neutral next"
+    ],
+    "reserved_positions": "Unchanged before answering, after answering, during comparison and on the next round; hover effects excluded",
+    "phone_outer_width": 390,
+    "phone_content_width": 375,
+    "phone_button_width": 97,
+    "phone_button_height": 112,
+    "phone_horizontal_overflow": false,
+    "browser_validation": "Passed laptop and phone layouts, two playback controls, answer feedback, next round and dark/light appearance",
+    "controls_before_answer": "Comparison and Next reserve space while hidden and unavailable to keyboard focus",
+    "control_symbols": {
+      "desktop_icon_box": 64,
+      "phone_icon_box": 48,
+      "previous_desktop_icon_box": 30,
+      "style": "Large filled play triangles and a thick filled right arrow for Next, with matching labels below",
+      "button_dimensions_and_row_position": "Unchanged from the preceding revision",
+      "browser_validation": "Passed at 1280px laptop and 390px phone widths; labels and icons fit; no horizontal overflow; dark and light appearances checked; playback, answer and Next verified"
+    },
+    "spacing_revision": {
+      "desktop_gap_previous": 32,
+      "desktop_gap_current": 96,
+      "desktop_row_width": 704,
+      "word_buttons_combined_width_at_1280px": 798,
+      "button_width_preserved": 170.67,
+      "scope": "Landscape viewports at least 900px wide",
+      "validation": "CSS geometry checked against the prior measured laptop layout; controls remain 94px narrower than the answer buttons combined; narrower-screen styling unchanged"
+    },
+    "title_typography": {
+      "badge": "/iː/ vs /ɪ/",
+      "desktop_title_font_weight": 800,
+      "desktop_title_line_height": 67.1,
+      "desktop_title_letter_spacing": -3.355,
+      "phone_practice_and_quiz_title_font_size": 46,
+      "phone_title_font_weight": 800,
+      "shared_heading_style": "Both activity headings use the same font family, size, weight, line height and letter spacing at each tested width",
+      "laptop_heading_area_width": 1096,
+      "game_card_width": 900,
+      "game_card_height": 540,
+      "game_card_document_top": 313.890625,
+      "desktop_and_phone_horizontal_overflow": false,
+      "validation": "Browser checked at 1280px laptop and 390px phone widths, in dark and light mode; regular-weight 48px badge and matching activity headings verified",
+      "desktop_title_font_size": 61,
+      "desktop_vowel_badge_font_size": 48,
+      "desktop_vowel_badge_font_weight": 400
+    }
+  },
+  "practice_invitation": {
+    "desktop_prompt_font_size": 28,
+    "phone_prompt_font_size": 24,
+    "button_font_size": 20,
+    "button_width_at_tested_widths": 300,
+    "button_height": 66,
+    "button_background": "#f4b64f",
+    "button_text_colour": "#39240d",
+    "validation": "Browser checked on laptop and phone in dark mode and on laptop in light mode; no horizontal overflow; button opens the guessing activity"
+  }
+}
