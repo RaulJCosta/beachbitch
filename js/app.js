@@ -14,10 +14,27 @@
     return `<svg class="icon ${className}" aria-hidden="true"><use href="#icon-${name}"/></svg>`;
   }
 
+  let artClipId = 0;
+
   function art(wordId, className = 'word-art') {
     const word = words.get(wordId);
     const cell = data.art.cells[word.artIndex];
-    return `<span class="${className}" aria-hidden="true"><svg viewBox="${cell.x} ${cell.y} ${cell.width} ${cell.height}" focusable="false"><image href="${data.art.file}" width="${data.art.width}" height="${data.art.height}"/></svg></span>`;
+    const clipId = `art-clip-${++artClipId}`;
+
+    return `<span class="${className}" aria-hidden="true">
+      <svg viewBox="${cell.x} ${cell.y} ${cell.width} ${cell.height}"
+           focusable="false">
+        <defs>
+          <clipPath id="${clipId}" clipPathUnits="userSpaceOnUse">
+            <rect x="${cell.x}" y="${cell.y}"
+                  width="${cell.width}" height="${cell.height}"/>
+          </clipPath>
+        </defs>
+        <image href="${data.art.file}"
+               width="${data.art.width}" height="${data.art.height}"
+               clip-path="url(#${clipId})"/>
+      </svg>
+    </span>`;
   }
 
   function notify(message) {
