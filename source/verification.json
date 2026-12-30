@@ -1,486 +1,55 @@
 {
-  "pairs": 20,
-  "words": 40,
-  "recordings": 61,
-  "original_recordings": 61,
-  "playback_copies": 61,
-  "six_requested_removals": "verified in data, credits, metadata and packaged files",
-  "full_word_ipa": "40 practice labels and both game answers; broad /iː/ and /ɪ/ convention",
-  "theme": "dark by default; light toggle; remembered preference and file-page navigation tested",
-  "assets": "all original and MP3 hashes verified against the previously decoded files",
-  "local_links": "passed",
-  "game_model_and_dom": {
-    "modelRounds": 12000,
-    "modelChecks": "passed",
-    "domInteractions": "passed",
-    "renderedBrowserPreview": "passed",
-    "tested": [
-      "pair and voice selection",
-      "stable replay",
-      "one answer per round",
-      "score/streak/reset",
-      "no immediate pair repeat",
-      "word buttons",
-      "recording diamonds",
-      "search",
-      "tab routing",
-      "error handling",
-      "stale playback events",
-      "answer feedback",
-      "comparison playback"
-    ]
-  },
-  "theme_unit_checks": "passed",
+  "pairs": 26,
+  "words": 52,
+  "recordings": 79,
+  "new_recordings": 18,
+  "audio_hash_checks": "All 79 original sizes/SHA-1 and MP3 sizes/SHA-256 match their manifests.",
+  "new_audio_decoding": "All 18 new MP3 copies decoded successfully.",
+  "attributions": "79 credit rows with playable files; 18 new rows include source, creator and licence links.",
+  "sprites": "Original atlas and 20 pairs unchanged; approved additional atlas copied byte-for-byte; all 12 cells in bounds.",
+  "local_links": "Both product HTML pages reference existing local files.",
+  "lid_exclusion": "Neskaya's lid-01 absent from both activities, active metadata, credits and assets.",
+  "speak_preview": "Disabled, without a destination or active mode.",
+  "content": "Updated IPA copy and 26-pair labels verified.",
+  "release": 13,
+  "base_library_version": 12,
+  "game_selection": "All 26 pairs, 52 words and 79 recordings selected deterministically through the real game model; listen-first gate, scoring, duplicate-answer guard and no immediate pair repeat passed.",
   "browser_checks": {
-    "desktop_dark_and_light": "passed",
-    "credits_layout": "passed",
-    "game_playback_and_scoring": "passed",
-    "phone_iframe_width": 390,
-    "phone_content_viewport": 375,
-    "phone_horizontal_overflow": false,
-    "phone_practice_ipa_labels": 40,
-    "phone_game_ipa_visible": true
-  },
-  "balanced_quiz_layout": {
-    "laptop_viewport_outer_width": 1280,
-    "laptop_content_width": 1265,
-    "laptop_viewport_height": 720,
-    "game_card_height_previous": 476.5,
-    "game_card_height_current": 540,
-    "choices_bottom": 750.890625,
-    "control_row_document_y": 388.890625,
-    "main_control_document_x": 280.5,
-    "control_width": 170.67,
-    "control_height": 108,
-    "controls": [
-      "Play again",
-      "Hear the other one",
-      "Next"
-    ],
-    "colours": [
-      "purple playback",
-      "teal comparison playback",
-      "neutral next"
-    ],
-    "reserved_positions": "Unchanged before answering, after answering, during comparison and on the next round; hover effects excluded",
-    "phone_outer_width": 390,
-    "phone_content_width": 375,
-    "phone_button_width": 97,
-    "phone_button_height": 112,
-    "phone_horizontal_overflow": false,
-    "browser_validation": "Passed laptop and phone layouts, two playback controls, answer feedback, next round and dark/light appearance",
-    "controls_before_answer": "Comparison and Next reserve space while hidden and unavailable to keyboard focus",
-    "control_symbols": {
-      "desktop_icon_box": 64,
-      "phone_icon_box": 48,
-      "previous_desktop_icon_box": 30,
-      "style": "Large filled play triangles and a thick filled right arrow for Next, with matching labels below",
-      "button_dimensions_and_row_position": "Unchanged from the preceding revision",
-      "browser_validation": "Passed at 1280px laptop and 390px phone widths; labels and icons fit; no horizontal overflow; dark and light appearances checked; playback, answer and Next verified"
+    "desktop": {
+      "viewport_width": 1363,
+      "viewport_height": 936,
+      "light_and_dark": "passed",
+      "new_sprite_crops": "All 12 new illustrations reviewed in the actual word controls.",
+      "new_lid_playback": "Played successfully, one recording, no error notice.",
+      "game": "Play, answer, feedback, score and Next checked in the UI.",
+      "instructional_font_px": 16,
+      "footer_font_px": 12
     },
-    "spacing_revision": {
-      "desktop_gap_previous": 32,
-      "desktop_gap_current": 96,
-      "desktop_row_width": 704,
-      "word_buttons_combined_width_at_1280px": 798,
-      "button_width_preserved": 170.67,
-      "scope": "Landscape viewports at least 900px wide",
-      "validation": "CSS geometry checked against the prior measured laptop layout; controls remain 94px narrower than the answer buttons combined; narrower-screen styling unchanged"
+    "phone": {
+      "iframe_width": 390,
+      "iframe_height": 844,
+      "content_width": 375,
+      "horizontal_overflow": false,
+      "four_tab_layout": "Readable two-column layout.",
+      "keyboard_end": "Selects Test your hearing, skipping disabled Speak yourself."
     },
-    "title_typography": {
-      "badge": "/iː/ vs /ɪ/",
-      "desktop_title_font_weight": 800,
-      "desktop_title_line_height": 67.1,
-      "desktop_title_letter_spacing": -3.355,
-      "phone_practice_and_quiz_title_font_size": 46,
-      "phone_title_font_weight": 800,
-      "shared_heading_style": "Both activity headings use the same font family, size, weight, line height and letter spacing at each tested width",
-      "laptop_heading_area_width": 1096,
-      "game_card_width": 900,
-      "game_card_height": 540,
-      "game_card_document_top": 313.890625,
-      "desktop_and_phone_horizontal_overflow": false,
-      "validation": "Browser checked at 1280px laptop and 390px phone widths, in dark and light mode; regular-weight 48px badge and matching activity headings verified",
-      "desktop_title_font_size": 61,
-      "desktop_vowel_badge_font_size": 48,
-      "desktop_vowel_badge_font_weight": 400
+    "laptop": {
+      "iframe_width": 1366,
+      "iframe_height": 768,
+      "content_width": 1351,
+      "horizontal_overflow": false,
+      "choices_bottom": 762.6875,
+      "choices_fit_in_viewport": true
+    },
+    "credits": {
+      "players": 79,
+      "new_rows": 18,
+      "lid_players": [
+        "lid-02"
+      ],
+      "supporting_text_font_px": 14,
+      "horizontal_overflow": false
     }
   },
-  "practice_invitation": {
-    "desktop_prompt_font_size": 28,
-    "phone_prompt_font_size": 24,
-    "button_font_size": 20,
-    "button_width_at_tested_widths": 300,
-    "button_height": 66,
-    "button_background": "#f4b64f",
-    "button_text_colour": "#39240d",
-    "validation": "Browser checked on laptop and phone in dark mode and on laptop in light mode; no horizontal overflow; button opens the guessing activity"
-  },
-  "branding_revision": {
-    "date": "2026-12-27",
-    "title": "Beach or Bitch?",
-    "archive_name": "beach_bitch.zip",
-    "header_logo": "assets/images/beach-bitch-logo.png",
-    "logo_dimensions": [
-      512,
-      512
-    ],
-    "favicon_dimensions": [
-      64,
-      64
-    ],
-    "apple_touch_icon_dimensions": [
-      180,
-      180
-    ],
-    "preamble_pair": [
-      "beach",
-      "bitch"
-    ],
-    "hero_pair": [
-      "beach",
-      "bitch"
-    ],
-    "hero_ipa": [
-      "/biːtʃ/",
-      "/bɪtʃ/"
-    ],
-    "word_atlas_sha256": "73f465967bcc9186e05c18e059f20e32e8bb990ddcf8140005f3124fe8e89b8c",
-    "validation": [
-      "DOM branding and hero assertions passed",
-      "Existing 12000-round and interaction checks passed",
-      "Existing dark/light theme checks passed",
-      "All local HTML asset and document links exist",
-      "All 122 original and playback audio files match previous release",
-      "Six requested audio exclusions retained"
-    ],
-    "visual_browser_preview": "Not run: browser executable unavailable and browser download blocked in this session."
-  },
-  "introduction_revision": {
-    "date": "2026-12-30",
-    "default_view": "intro",
-    "tabs": [
-      "Start here",
-      "Listen & learn",
-      "Test your hearing"
-    ],
-    "intro_word_pair": [
-      "beach",
-      "bitch"
-    ],
-    "intro_audio_speaker": "Dvortygirl",
-    "intro_recordings": [
-      "beach-02",
-      "bitch-01"
-    ],
-    "diagrams": "Two original simplified SVG side views; /iː/ tongue body higher and farther forward than /ɪ/.",
-    "sprite_cell_clipping": "Explicit SVG clipPath; unique per-render IDs.",
-    "functional_checks": {
-      "passed": true,
-      "checks": [
-        "intro default",
-        "no autoplay",
-        "same-speaker beach/bitch playback",
-        "both call-to-action destinations",
-        "tab transitions stop audio",
-        "three-tab roving focus and arrow/Home/End keys",
-        "hash links and invalid-hash fallback",
-        "current quiz round retained",
-        "unique sprite clipping masks",
-        "updated hearing-test labels"
-      ]
-    },
-    "regressions": "12000 deterministic rounds, all 61 variants, practice controls, replay, compare, scoring, search, error handling, dark/light preference and cross-page theme checks passed.",
-    "asset_checks": "Local references, SVG syntax, static ID uniqueness and unchanged audio/data/artwork passed.",
-    "browser_visual_preview": "Unavailable in this environment. SVG diagram renders inspected locally.",
-    "changed_files": [
-      "index.html",
-      "credits.html",
-      "js/app.js",
-      "css/intro.css",
-      "assets/images/mouth-i.svg",
-      "assets/images/mouth-small-i.svg",
-      "README.md",
-      "source/verification.json"
-    ]
-  },
-  "refinement_revision": {
-    "date": "2026-12-30",
-    "removed": "Why the name? eyebrow and old caption",
-    "new_illustration": "assets/images/dog-with-lead.png",
-    "speech_bubble": "Ruff? Someone said beach?",
-    "palette": "Sage green for /iː/, coral for /ɪ/; word-based quiz classes correctly handle shuffled options.",
-    "navigation": "All six section-to-section button routes passed.",
-    "layout": {
-      "method": "Font measurements and responsive sizing constraints, not a browser render",
-      "desktop": [
-        {
-          "font": "DejaVu Sans",
-          "viewport": 900,
-          "text_width": 540.8,
-          "column_width": 584,
-          "spare": 43.2
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 1024,
-          "text_width": 553.8,
-          "column_width": 680.0,
-          "spare": 126.2
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 1280,
-          "text_width": 636.2,
-          "column_width": 762,
-          "spare": 125.8
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 1440,
-          "text_width": 636.2,
-          "column_width": 762,
-          "spare": 125.8
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 900,
-          "text_width": 501.6,
-          "column_width": 584,
-          "spare": 82.4
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 1024,
-          "text_width": 513.6,
-          "column_width": 680.0,
-          "spare": 166.4
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 1280,
-          "text_width": 590.1,
-          "column_width": 762,
-          "spare": 171.9
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 1440,
-          "text_width": 590.1,
-          "column_width": 762,
-          "spare": 171.9
-        }
-      ],
-      "mobile": [
-        {
-          "font": "DejaVu Sans",
-          "viewport": 320,
-          "cta_text_space": 89.0,
-          "longest_word": 86.6,
-          "mascot_width": 280,
-          "heading_span_width": 265.6
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 360,
-          "cta_text_space": 109.0,
-          "longest_word": 86.6,
-          "mascot_width": 280,
-          "heading_span_width": 265.6
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 375,
-          "cta_text_space": 116.5,
-          "longest_word": 86.6,
-          "mascot_width": 280,
-          "heading_span_width": 265.6
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 390,
-          "cta_text_space": 124.0,
-          "longest_word": 86.6,
-          "mascot_width": 280,
-          "heading_span_width": 273.4
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 430,
-          "cta_text_space": 144.0,
-          "longest_word": 86.6,
-          "mascot_width": 280,
-          "heading_span_width": 301.4
-        },
-        {
-          "font": "DejaVu Sans",
-          "viewport": 620,
-          "cta_text_space": 235.0,
-          "longest_word": 86.6,
-          "mascot_width": 280,
-          "heading_span_width": 383.7
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 320,
-          "cta_text_space": 89.0,
-          "longest_word": 77.6,
-          "mascot_width": 280,
-          "heading_span_width": 229.7
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 360,
-          "cta_text_space": 109.0,
-          "longest_word": 77.6,
-          "mascot_width": 280,
-          "heading_span_width": 229.7
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 375,
-          "cta_text_space": 116.5,
-          "longest_word": 77.6,
-          "mascot_width": 280,
-          "heading_span_width": 229.7
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 390,
-          "cta_text_space": 124.0,
-          "longest_word": 77.6,
-          "mascot_width": 280,
-          "heading_span_width": 236.4
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 430,
-          "cta_text_space": 144.0,
-          "longest_word": 77.6,
-          "mascot_width": 280,
-          "heading_span_width": 260.7
-        },
-        {
-          "font": "Noto Sans",
-          "viewport": 620,
-          "cta_text_space": 235.0,
-          "longest_word": 77.6,
-          "mascot_width": 280,
-          "heading_span_width": 331.8
-        }
-      ],
-      "normal_long_vowel_text_contrast": {
-        "light": 6.6296323434055555,
-        "dark": 8.517263463159699
-      }
-    },
-    "regressions": "12000 deterministic rounds, all recordings and word choices, both activities, introduction playback, audio cancellation, retained rounds, score/error handling, theme preference and sprite clipping passed.",
-    "assets": "Local links, SVG syntax, static ID uniqueness and original audio/data/artwork integrity passed.",
-    "visual_browser_preview": "Local-file navigation blocked by cloud-browser URL policy; no rendered browser preview performed.",
-    "changed_files": [
-      "index.html",
-      "js/app.js",
-      "css/styles.css",
-      "css/theme.css",
-      "css/intro.css",
-      "assets/images/mouth-i.svg",
-      "assets/images/dog-with-lead.png",
-      "README.md",
-      "source/verification.json"
-    ]
-  },
-  "mouth_layer_revision": {
-    "date": "2026-12-30",
-    "description": "Approved curly-haired head shared as one PNG, with separate SVG tongue/teeth/palate overlays stacked by responsive CSS grid.",
-    "head": {
-      "file": "assets/images/mouth-head.png",
-      "pixels": [
-        550,
-        460
-      ],
-      "logical_frame": [
-        275,
-        230
-      ],
-      "sha256": "9d9a65df009d65344713f1ce0b1e41c1238b0cb1ee48e4119439372ae9fd976d"
-    },
-    "overlays": [
-      {
-        "file": "assets/images/mouth-i.svg",
-        "sha256": "0ab41e345bc2bd74cc050706774d7c55a3d8caecdcb5ef4b92ca7f8af8d21a74",
-        "approved_source_sha256": "4c1580a11024cc932f66f3afe8cdcf5594a22272fd246228e52b0b437f23178e",
-        "anatomical_paths_and_cavity_clip_unchanged": true
-      },
-      {
-        "file": "assets/images/mouth-small-i.svg",
-        "sha256": "2a3684f24bd94680af5a6b82c05315dc94c610ea6c1670812309647aa70461ad",
-        "approved_source_sha256": "56f972c0fd8099c50991ae165ef47343f6828b690dbdec4da0d63b5ab114b7cb",
-        "anatomical_paths_and_cavity_clip_unchanged": true
-      }
-    ],
-    "accessibility": "One labelled composite image per vowel; component images have empty alt text and are hidden from assistive technology.",
-    "layout": {
-      "desktop_height": 224,
-      "tablet_height": 205,
-      "mobile_height": 196,
-      "max_width": 300,
-      "layers": "Both layers share one CSS grid cell and object-fit: contain."
-    },
-    "image_validation": {
-      "passed": true,
-      "method": "PNG/SVG compositing and DOM inspection, not browser rendering",
-      "comparisons": 24,
-      "tested_image_boxes": [
-        [
-          275,
-          230
-        ],
-        [
-          550,
-          460
-        ],
-        [
-          300,
-          224
-        ],
-        [
-          260,
-          205
-        ],
-        [
-          232,
-          196
-        ],
-        [
-          202,
-          196
-        ]
-      ],
-      "backgrounds": [
-        "dark",
-        "light"
-      ],
-      "max_mean_channel_difference_out_of_255": 1.2788,
-      "note": "Minor head-edge resampling differences are expected when exporting the shared PNG; anatomical vector paths are compared exactly."
-    },
-    "functional_checks": "Passed: 12000 deterministic game rounds covering all 20 pairs, 40 words and 61 recordings; playback, answers, comparison, score/reset, errors, practice search/variants, all six section routes, tab keyboard navigation, direct links and theme preferences.",
-    "package_checks": {
-      "local_html_links": 212,
-      "svg_xml_and_clip_references": "passed",
-      "unchanged_original_recordings": 61,
-      "unchanged_playback_files": 61,
-      "audio_metadata_credits_tables_and_word_atlas": "Unchanged from previous package; only the mouth-diagram description changed on the credits page."
-    },
-    "browser_preview": "No rendered browser preview performed for this revision; image compositing, CSS sizing constraints and DOM interactions checked.",
-    "changed_files": [
-      "README.md",
-      "assets/images/mouth-head.png",
-      "assets/images/mouth-i.svg",
-      "assets/images/mouth-small-i.svg",
-      "credits.html",
-      "css/intro.css",
-      "index.html",
-      "source/verification.json"
-    ]
-  }
+  "copy_and_layout": "Header uses the shared sage/coral vowel colours. Revised spelling and vowel copy, 16px teaching notes, shorter hero spacing and a disabled construction tab are included."
 }

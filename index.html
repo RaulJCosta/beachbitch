@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/intro.css">
   <link rel="stylesheet" href="css/quiz-layout.css">
+  <link rel="stylesheet" href="css/updates.css">
   <script defer src="js/data.js"></script>
   <script defer src="js/game.js"></script>
   <script defer src="js/app.js"></script>
@@ -22,6 +23,7 @@
   <a class="skip-link" href="#main">Skip to the content</a>
   <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="icon-info" viewBox="0 0 24 24"><circle class="stroke" cx="12" cy="12" r="9"/><path class="stroke" d="M12 11v6"/><circle cx="12" cy="7" r="1.3"/></symbol>
+    <symbol id="icon-microphone" viewBox="0 0 24 24"><rect class="stroke" x="9" y="3" width="6" height="11" rx="3"/><path class="stroke" d="M6 10v2a6 6 0 0 0 12 0v-2M12 18v3m-4 0h8"/></symbol>
     <symbol id="icon-speaker" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path class="stroke" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
     <symbol id="icon-play" viewBox="0 0 32 32"><path d="M7 5.5c0-1.6 1.8-2.6 3.2-1.8L28 14.2c1.4.8 1.4 2.8 0 3.6L10.2 28.3C8.8 29.1 7 28.1 7 26.5v-21Z"/></symbol>
     <symbol id="icon-next" viewBox="0 0 32 32"><path d="M4.5 12.2H17V5.8L28.2 16 17 26.2v-6.4H4.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
@@ -34,7 +36,7 @@
   <header class="site-header shell">
     <a class="brand" href="index.html#intro" aria-label="Beach or Bitch? home">
       <img class="brand-logo" src="assets/images/beach-bitch-logo.png" alt="" width="60" height="60">
-      <span>Beach<span class="brand-light"> or </span>Bitch<span class="brand-dot">?</span></span>
+      <span><span class="brand-long">Beach</span><span class="brand-light"> or </span><span class="brand-short">Bitch</span><span class="brand-dot">?</span></span>
     </a>
     <span class="header-note">English, one sound at a time</span>
     <div class="header-actions"><button class="theme-toggle" data-theme-toggle type="button" aria-label="Switch to light mode"><span class="theme-label">Light mode</span></button><a class="credits-link" href="credits.html">Audio &amp; credits</a></div>
@@ -50,15 +52,19 @@
         <button id="tab-quiz" class="mode-tab" role="tab" aria-selected="false" aria-controls="quiz" tabindex="-1" data-mode="quiz" type="button">
           <svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg>Test your hearing
         </button>
+        <button id="tab-speak" class="mode-tab mode-tab-unavailable" role="tab" aria-selected="false" aria-disabled="true" tabindex="-1" type="button" disabled title="Speak yourself — under construction">
+          <span class="mode-tab-label"><svg class="icon" aria-hidden="true"><use href="#icon-microphone"/></svg><span>Speak yourself</span></span>
+          <span class="construction-tag"><span aria-hidden="true">🚧</span><span>Under construction</span></span>
+        </button>
       </div>
-      <span class="vowel-badge" aria-label="English vowels i versus small capital I"><span class="vowel-symbol vowel-symbol-long">/iː/</span> <span>vs</span> <span class="vowel-symbol vowel-symbol-short">/ɪ/</span></span>
+      <span class="vowel-badge" aria-label="The two English vowel sounds, as in beach and bitch"><span class="vowel-symbol vowel-symbol-long">/iː/</span> <span>vs</span> <span class="vowel-symbol vowel-symbol-short">/ɪ/</span></span>
     </nav>
 
     <section id="intro" class="activity-panel welcome-panel" role="tabpanel" aria-labelledby="tab-intro">
       <div class="welcome-hero">
         <div class="welcome-copy">
           <h1>A little vowel.<br>A <span class="heading-mark">big difference.</span></h1>
-          <p class="welcome-joke">Call your dog a <em>beach</em> and she might start looking for her lead.</p>
+          <p class="welcome-joke">Call your dog a <em>beach</em> and she might start looking for her <em>lead</em>.</p>
           <p class="welcome-lead">English hears two different vowels in <strong>beach</strong> and <strong>bitch</strong>. If they sound alike to you, your ears can learn the difference.</p>
         </div>
         <figure class="welcome-mascot">
@@ -67,7 +73,7 @@
       </div>
 
       <section class="vowel-lesson" aria-labelledby="vowel-lesson-title">
-        <div class="lesson-heading"><p class="eyebrow">A QUICK LOOK INSIDE</p><h2 id="vowel-lesson-title">Two sounds. Two symbols.</h2><p>English spelling gives you clues. The <abbr title="International Phonetic Alphabet">IPA</abbr> symbols between /slashes/ tell you which sound to make.</p></div>
+        <div class="lesson-heading"><p class="eyebrow">A QUICK LOOK INSIDE</p><h2 id="vowel-lesson-title">Two sounds. Two symbols.</h2><p>English, like most languages, can spell the same sound in several ways. We use the IPA (International Phonetic Alphabet) symbols <span class="vowel-symbol-long">/iː/</span> and <span class="vowel-symbol-short">/ɪ/</span> to identify these sounds, whatever the spelling.</p></div>
         <div class="vowel-cards">
           <article class="vowel-card vowel-long" aria-labelledby="long-vowel-title">
             <header><h3 id="long-vowel-title">/iː/</h3><span class="vowel-word">as in <strong>beach</strong></span></header>
@@ -79,7 +85,7 @@
               <figcaption><span class="tongue-dot" aria-hidden="true"></span> Tongue high and forward</figcaption>
             </figure>
             <p class="mouth-cue">Lift the body of your tongue towards the front of the roof of your mouth. Keep a little space for the sound to flow.</p>
-            <p class="symbol-note"><span class="symbol-token">i + ː</span> Lower-case <strong>i</strong> with a length mark. This vowel is often longer.</p>
+            <p class="symbol-note">For <span class="ipa-inline">/i/</span>, the tongue is as high and as far forward as vowels normally go. We write <span class="ipa-inline">/iː/</span> because most speakers also lengthen this vowel.</p>
             <div class="spelling-strip"><span class="spelling-label">Look for</span><span>b<mark>ea</mark>ch</span><span>sh<mark>ee</mark>p</span><span>s<mark>ea</mark>t</span></div>
           </article>
           <article class="vowel-card vowel-short" aria-labelledby="short-vowel-title">
@@ -92,12 +98,12 @@
               <figcaption><span class="tongue-dot" aria-hidden="true"></span> A little lower and farther back</figcaption>
             </figure>
             <p class="mouth-cue">Let the body of your tongue sit a little lower and farther back. Keep your lips unrounded for both vowels.</p>
-            <p class="symbol-note"><span class="symbol-token">ɪ</span> Small-capital <strong>ɪ</strong> names a different vowel. It is often shorter.</p>
+            <p class="symbol-note">We call <span class="ipa-inline">/ɪ/</span> near-close and near-front. It is a close neighbour of <span class="ipa-inline">/i/</span>, with the tongue slightly lower and further back.</p>
             <div class="spelling-strip"><span class="spelling-label">Look for</span><span>b<mark>i</mark>tch</span><span>sh<mark>i</mark>p</span><span>s<mark>i</mark>t</span></div>
           </article>
         </div>
         <div class="lesson-takeaway"><span class="takeaway-spark" aria-hidden="true">✦</span><p><strong>A different sound, not only a different length.</strong> Stretching /ɪ/ will not turn it into /iː/. Listen for the change in the vowel itself.</p></div>
-        <p class="lesson-footnote">Simplified side views: coloured area = tongue. Mouth positions and vowel length vary with speaker and accent. These are common spellings, not a complete spelling rule.</p>
+        <p class="lesson-footnote">Simplified side views: coloured area = tongue. The examples are common words, not a complete spelling rule.</p>
       </section>
 
       <section class="intro-listen" aria-labelledby="intro-listen-title">
@@ -118,8 +124,8 @@
         <div class="intro-copy">
           <p class="eyebrow"><span class="tiny-spark" aria-hidden="true">✦</span> A SMALL SOUND. A DIFFERENT WORD.</p>
           <h1>Train your <span class="heading-mark">ear.</span></h1>
-          <p class="intro-description">Explore 20 pairs, one small sound at a time.<br>Tap a word, listen closely, then try its partner.</p>
-          <div class="intro-facts"><span>20 word pairs</span><span>Real human voices</span><span>No timer</span></div>
+          <p class="intro-description">Explore 26 pairs, one small sound at a time.<br>Tap a word, listen closely, then try its partner.</p>
+          <div class="intro-facts"><span>26 word pairs</span><span>Real human voices</span><span>No timer</span></div>
         </div>
         <div class="hero-pair" aria-hidden="true">
           <span class="hero-orbit"></span><span class="hero-star star-one">✦</span><span class="hero-star star-two">✧</span>

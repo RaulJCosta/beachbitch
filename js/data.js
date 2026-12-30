@@ -1,4 +1,4 @@
-/* Local recordings, broad word IPA and illustration coordinates. */
+/* Local recordings and illustration coordinates. Both sprite sheets are bundled. */
 window.SOUND_PAIRS_DATA = {
   "pairs": [
     {
@@ -725,6 +725,234 @@ window.SOUND_PAIRS_DATA = {
           "ipa": "/bɪn/"
         }
       ]
+    },
+    {
+      "id": "pair-21",
+      "words": [
+        {
+          "id": "lead",
+          "word": "lead",
+          "artSheet": "additional",
+          "artIndex": 0,
+          "ipa": "/liːd/",
+          "recordings": [
+            {
+              "id": "lead-01",
+              "file": "assets/audio/playback/lead-01.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        },
+        {
+          "id": "lid",
+          "word": "lid",
+          "artSheet": "additional",
+          "artIndex": 1,
+          "ipa": "/lɪd/",
+          "recordings": [
+            {
+              "id": "lid-02",
+              "file": "assets/audio/playback/lid-02.mp3",
+              "speaker": "Commander Keane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-22",
+      "words": [
+        {
+          "id": "feast",
+          "word": "feast",
+          "artSheet": "additional",
+          "artIndex": 2,
+          "ipa": "/fiːst/",
+          "recordings": [
+            {
+              "id": "feast-01",
+              "file": "assets/audio/playback/feast-01.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        },
+        {
+          "id": "fist",
+          "word": "fist",
+          "artSheet": "additional",
+          "artIndex": 3,
+          "ipa": "/fɪst/",
+          "recordings": [
+            {
+              "id": "fist-01",
+              "file": "assets/audio/playback/fist-01.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-23",
+      "words": [
+        {
+          "id": "weep",
+          "word": "weep",
+          "artSheet": "additional",
+          "artIndex": 4,
+          "ipa": "/wiːp/",
+          "recordings": [
+            {
+              "id": "weep-01",
+              "file": "assets/audio/playback/weep-01.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        },
+        {
+          "id": "whip",
+          "word": "whip",
+          "artSheet": "additional",
+          "artIndex": 5,
+          "ipa": "/wɪp/",
+          "recordings": [
+            {
+              "id": "whip-01",
+              "file": "assets/audio/playback/whip-01.mp3",
+              "speaker": "Speaker: Vealhurl; Recorder: Vealhurl"
+            },
+            {
+              "id": "whip-02",
+              "file": "assets/audio/playback/whip-02.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-24",
+      "words": [
+        {
+          "id": "green",
+          "word": "green",
+          "artSheet": "additional",
+          "artIndex": 6,
+          "ipa": "/ɡɹiːn/",
+          "recordings": [
+            {
+              "id": "green-01",
+              "file": "assets/audio/playback/green-01.mp3",
+              "speaker": "Speaker: Back ache; Recorder: Back ache"
+            },
+            {
+              "id": "green-02",
+              "file": "assets/audio/playback/green-02.mp3",
+              "speaker": "Association Shtooka, Judith Franck"
+            },
+            {
+              "id": "green-03",
+              "file": "assets/audio/playback/green-03.mp3",
+              "speaker": "Commander Keane"
+            },
+            {
+              "id": "green-04",
+              "file": "assets/audio/playback/green-04.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        },
+        {
+          "id": "grin",
+          "word": "grin",
+          "artSheet": "additional",
+          "artIndex": 7,
+          "ipa": "/ɡɹɪn/",
+          "recordings": [
+            {
+              "id": "grin-01",
+              "file": "assets/audio/playback/grin-01.mp3",
+              "speaker": "Neskaya"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-25",
+      "words": [
+        {
+          "id": "teen",
+          "word": "teen",
+          "artSheet": "additional",
+          "artIndex": 8,
+          "ipa": "/tiːn/",
+          "recordings": [
+            {
+              "id": "teen-01",
+              "file": "assets/audio/playback/teen-01.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        },
+        {
+          "id": "tin",
+          "word": "tin",
+          "artSheet": "additional",
+          "artIndex": 9,
+          "ipa": "/tɪn/",
+          "recordings": [
+            {
+              "id": "tin-01",
+              "file": "assets/audio/playback/tin-01.mp3",
+              "speaker": "Dvortygirl"
+            },
+            {
+              "id": "tin-02",
+              "file": "assets/audio/playback/tin-02.mp3",
+              "speaker": "Muke Tever (Muke)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pair-26",
+      "words": [
+        {
+          "id": "reap",
+          "word": "reap",
+          "artSheet": "additional",
+          "artIndex": 10,
+          "ipa": "/ɹiːp/",
+          "recordings": [
+            {
+              "id": "reap-01",
+              "file": "assets/audio/playback/reap-01.mp3",
+              "speaker": "Dvortygirl"
+            }
+          ]
+        },
+        {
+          "id": "rip",
+          "word": "rip",
+          "artSheet": "additional",
+          "artIndex": 11,
+          "ipa": "/ɹɪp/",
+          "recordings": [
+            {
+              "id": "rip-01",
+              "file": "assets/audio/playback/rip-01.mp3",
+              "speaker": "Dvortygirl"
+            },
+            {
+              "id": "rip-02",
+              "file": "assets/audio/playback/rip-02.mp3",
+              "speaker": "Commander Keane"
+            }
+          ]
+        }
+      ]
     }
   ],
   "art": {
@@ -973,5 +1201,86 @@ window.SOUND_PAIRS_DATA = {
         "height": 192
       }
     ]
+  },
+  "artSheets": {
+    "additional": {
+      "file": "assets/images/word-atlas-extra.png",
+      "width": 1448,
+      "height": 1086,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 362,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 724,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 1086,
+          "y": 0,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 0,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 362,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 724,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 1086,
+          "y": 362,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 0,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 362,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 724,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        },
+        {
+          "x": 1086,
+          "y": 724,
+          "width": 362,
+          "height": 362
+        }
+      ]
+    }
   }
 };

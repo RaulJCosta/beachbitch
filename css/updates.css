@@ -1,0 +1,90 @@
+/* Readable teaching notes, four activity tabs and the shared vowel colours. */
+.brand-long, .vowel-symbol-long { color: var(--long-accent); }
+.brand-short, .vowel-symbol-short { color: var(--short-accent); }
+.brand .brand-light { color: var(--muted); }
+.mode-tabs { flex: 1 1 auto; align-items: stretch; }
+.mode-tab { flex: 1 1 auto; padding-inline: 16px; font-size: 1rem; }
+.mode-tab-unavailable,
+:root[data-theme="dark"] .mode-tab-unavailable {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 66px;
+  padding: 8px 12px;
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 1;
+  background: transparent;
+}
+.mode-tab-label { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.mode-tab-unavailable:hover:not(.is-active),
+:root[data-theme="dark"] .mode-tab-unavailable:hover:not(.is-active) { color: var(--muted); background: transparent; }
+.construction-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  max-width: 100%;
+  padding: 3px 7px;
+  border: 1px solid #c18b26;
+  border-radius: 6px;
+  background: #db6e1a;
+  color: #38290e;
+  font-size: .8125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+  box-shadow: 0 1px 0 #00000012;
+}
+.welcome-hero { gap: 28px; padding-block: 26px; }
+.welcome-copy { display: grid; gap: 14px; }
+.welcome-copy h1, .welcome-joke, .welcome-lead { margin: 0; }
+.welcome-copy h1 { line-height: 1.08; }
+.welcome-lead { font-size: 1.0625rem; line-height: 1.65; }
+.welcome-mascot img { max-width: 300px; }
+.lesson-heading > p:last-child { font-size: 1rem; line-height: 1.65; }
+.lesson-heading { max-width: 800px; }
+.vowel-card figcaption { font-size: .9375rem; line-height: 1.5; }
+.mouth-cue, .symbol-note { font-size: 1rem; line-height: 1.65; }
+.ipa-inline { font-family: "DejaVu Sans", "Noto Sans", system-ui, sans-serif; color: var(--vowel-accent); white-space: nowrap; }
+.spelling-label { font-size: .875rem; }
+.lesson-takeaway p, .lesson-footnote { font-size: 1rem; line-height: 1.65; }
+.lesson-footnote { margin-top: 16px; }
+.intro-listen > p:not(.eyebrow) { font-size: 1rem; }
+.intro-listen .intro-reassurance { font-size: .875rem; }
+.library-toolbar p, .search-field input { font-size: 1rem; }
+.theme-toggle { font-size: .875rem; }
+.score-label, .round-pill, .round-subtitle, .keyboard-tip { font-size: .875rem; }
+.quiet-button { font-size: .875rem; }
+.play-hint, .quiz-feedback p { font-size: .9375rem; line-height: 1.5; }
+.credits-info p { font-size: 1rem; }
+.credits-table { font-size: .9375rem; }
+.credits-table th, .credit-original, .credit-detail { font-size: .875rem; }
+.credits-footnote { font-size: .9375rem; line-height: 1.65; }
+@media (min-width: 761px) {
+  .intro-facts { font-size: .875rem; }
+  .credits-link { font-size: .9375rem; }
+  .word-ipa, .answer-button .word-ipa { font-size: 1rem; }
+  .column-guide { font-size: .9375rem; }
+  .playback-controls .play-label { font-size: .9375rem; }
+  .quiz-heading > p:last-child { font-size: 1rem; }
+  .score-strip .quiet-button { font-size: .875rem; }
+}
+@media (max-width: 1100px) {
+  .vowel-badge { display: none; }
+}
+@media (max-width: 620px) {
+  .mode-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+  .mode-tab { min-width: 0; min-height: 62px; padding: 9px 8px; font-size: .875rem; }
+  .mode-tab .icon { display: inline-block; width: 17px; height: 17px; }
+  .mode-tab-label { gap: 6px; }
+  .mode-tab-unavailable { min-height: 66px; padding-block: 6px; }
+  .construction-tag { font-size: .75rem; padding: 3px 5px; }
+  .welcome-hero { gap: 18px; padding-block: 24px 26px; }
+  .welcome-copy { gap: 13px; }
+  .welcome-lead { font-size: 1rem; }
+  .welcome-mascot { margin-top: 0; }
+  .library-toolbar p { font-size: .875rem; }
+  .column-guide { font-size: .875rem; }
+  .credits-table { font-size: .875rem; }
+}

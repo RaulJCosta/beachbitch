@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-26",
+  "snapshot_date": "2026-12-30",
   "pairs": [
     [
       "sheep",
@@ -80,6 +80,30 @@
     [
       "bean",
       "bin"
+    ],
+    [
+      "lead",
+      "lid"
+    ],
+    [
+      "feast",
+      "fist"
+    ],
+    [
+      "weep",
+      "whip"
+    ],
+    [
+      "green",
+      "grin"
+    ],
+    [
+      "teen",
+      "tin"
+    ],
+    [
+      "reap",
+      "rip"
     ]
   ],
   "recordings": [
@@ -8509,6 +8533,3036 @@
           "hidden": ""
         }
       }
+    },
+    {
+      "id": "lead-01",
+      "word": "lead",
+      "pair_words": [
+        "lead",
+        "lid"
+      ],
+      "pair_index_in_supplement": 1,
+      "vowel_group": "i",
+      "target_ipa": "liːd",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/lead#English",
+      "wiktionary_revision": 96557926,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=lead&oldid=96557926#English",
+      "wiktionary_headings": [
+        "English",
+        "Etymology 2",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-lead-guide.oga",
+      "requested_file_title": "File:En-us-lead-guide.oga",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-lead-guide.oga",
+      "description_revision": 927115899,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-lead-guide.oga&oldid=927115899",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/En-us-lead-guide.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2006-06-19T00:55:19Z",
+      "original_path": "assets/audio/originals/lead/01_En-us-lead-guide.oga",
+      "local_path": "audio/lead/01_En-us-lead-guide.oga",
+      "playback_path": "assets/audio/playback/lead-01.mp3",
+      "expected_bytes": 13124,
+      "expected_sha1": "f0aabedbba38613fcc5d19b1842cfae194398cab",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "File-page description explicitly says recorded by Dvortygirl.",
+      "source_credit_md": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2006-06-19 00:55:19",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-lead-guide",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|Files with no machine-readable source|License migration redundant|Self-published work|Assumed own work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the term in US English, recorded by <a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>, 18 June 2006",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "19 June 2006 (original upload date)",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a> assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "ace53749cf99c0d119f2dbdc7a90b70fb1f480c3c98b722d080957fe9842b6f3",
+      "playback_sha256": "2bf1303214bd128124a0ded2d66b5c3794d6e340478d18b8d4ada26f5fd931d7",
+      "playback_bytes": 11307,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.592109"
+        }
+      },
+      "duration_seconds": 0.592109,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "lid-02",
+      "word": "lid",
+      "pair_words": [
+        "lead",
+        "lid"
+      ],
+      "pair_index_in_supplement": 1,
+      "vowel_group": "ɪ",
+      "target_ipa": "lɪd",
+      "wiktionary_label": "Audio (Australia):",
+      "display_label": "Audio (Australia):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/lid#English",
+      "wiktionary_revision": 96409383,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=lid&oldid=96409383#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-au-lid.ogg",
+      "requested_file_title": "File:en-au-lid.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-au-lid.ogg",
+      "description_revision": 1202469543,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-au-lid.ogg&oldid=1202469543",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/En-au-lid.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2019-01-06T06:16:58Z",
+      "original_path": "assets/audio/originals/lid/02_En-au-lid.ogg",
+      "local_path": "audio/lid/02_En-au-lid.ogg",
+      "playback_path": "assets/audio/playback/lid-02.mp3",
+      "expected_bytes": 16010,
+      "expected_sha1": "a95a961b60c90cd0e01fb239e12faa0fef073298",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator_md": "[Commander Keane](https://commons.wikimedia.org/wiki/User:Commander_Keane)",
+      "creator_text": "Commander Keane",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "CC BY-SA 4.0",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/4.0"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2019-01-06 06:16:58",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-au-lid",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Australian English pronunciation|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation in English of \"lid\". Male, Australian accent.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-01-06",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Commander_Keane\" title=\"User:Commander Keane\">Commander Keane</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "16b90df6d4e5efb14fa0b3adaa60f0226ec7725056f1022c72392bdd885827b4",
+      "playback_sha256": "6e0642463adc47698dbcd5762da65dabebe01264ae832e7a89f9f4eed50952f8",
+      "playback_bytes": 14387,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "1.126531"
+        }
+      },
+      "duration_seconds": 1.126531,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Commander_Keane\">Commander Keane</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "feast-01",
+      "word": "feast",
+      "pair_words": [
+        "feast",
+        "fist"
+      ],
+      "pair_index_in_supplement": 2,
+      "vowel_group": "i",
+      "target_ipa": "fiːst",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/feast#English",
+      "wiktionary_revision": 95937753,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=feast&oldid=95937753#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-feast.ogg",
+      "requested_file_title": "File:En-us-feast.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-feast.ogg",
+      "description_revision": 1104836382,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-feast.ogg&oldid=1104836382",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/En-us-feast.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2007-05-09T07:14:47Z",
+      "original_path": "assets/audio/originals/feast/01_En-us-feast.ogg",
+      "local_path": "audio/feast/01_En-us-feast.ogg",
+      "playback_path": "assets/audio/playback/feast-01.mp3",
+      "expected_bytes": 12925,
+      "expected_sha1": "1d0c7fbc01e1709941395beeb40a5716b4a152b9",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Self, recorded using the program [Shtooka](https://commons.wikimedia.org/wiki/Commons:Shtooka).",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2007-05-09 07:14:47",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-feast",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Audio pronunciation of the term 'feast' in United States English.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2007-05-09",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "Self, recorded using the program <a href=\"//commons.wikimedia.org/wiki/Commons:Shtooka\" title=\"Commons:Shtooka\">Shtooka</a>.",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "Dual licensed per GFDL Version 1.2 or later / Creative Commons Attribution ShareAlike license versions 2.5, 2.0, and 1.0 as noted.",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "4101f40aec4991d341b9a7e896c462fc7e35aa78f4d629adab05f4fb78a439d5",
+      "playback_sha256": "3baa2e349d6a1d9f5e5709d7fac9449a85d97d6a0e3d5bb230074d608a7e71f5",
+      "playback_bytes": 11863,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.000000"
+        }
+      },
+      "duration_seconds": 1.0,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Self, recorded using the program <a href=\"https://commons.wikimedia.org/wiki/Commons:Shtooka\">Shtooka</a>.",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "fist-01",
+      "word": "fist",
+      "pair_words": [
+        "feast",
+        "fist"
+      ],
+      "pair_index_in_supplement": 2,
+      "vowel_group": "ɪ",
+      "target_ipa": "fɪst",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/fist#English",
+      "wiktionary_revision": 96566903,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=fist&oldid=96566903#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-fist.ogg",
+      "requested_file_title": "File:en-us-fist.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-fist.ogg",
+      "description_revision": 1199550742,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-fist.ogg&oldid=1199550742",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/En-us-fist.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2005-08-14T06:30:40Z",
+      "original_path": "assets/audio/originals/fist/01_En-us-fist.ogg",
+      "local_path": "audio/fist/01_En-us-fist.ogg",
+      "playback_path": "assets/audio/playback/fist-01.mp3",
+      "expected_bytes": 11539,
+      "expected_sha1": "75c2ab21dddf8710f6cd2f5c4bbef9a09489336e",
+      "original_mime": "application/ogg",
+      "license_name": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:En-us-fist.ogg",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "Public domain",
+          "links": [],
+          "attribution_required": [
+            "false"
+          ],
+          "attribution_text": [],
+          "text": "Public domainPublic domainfalsefalse"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2005-08-14 06:30:40",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-fist",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|Self-published work|PD-self",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the word 'fist' in US English",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2005-08-13",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "e69707b723f0ca2eff1f8f835e7251ac99881187f42c67d72db5e31cb2bfd93f",
+      "playback_sha256": "45c3a1958b043efa4980ddab1ebb87e0edcb2ef2d2bda87174c1fd8b8ffcc03b",
+      "playback_bytes": 9096,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.696599"
+        }
+      },
+      "duration_seconds": 0.696599,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "weep-01",
+      "word": "weep",
+      "pair_words": [
+        "weep",
+        "whip"
+      ],
+      "pair_index_in_supplement": 3,
+      "vowel_group": "i",
+      "target_ipa": "wiːp",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/weep#English",
+      "wiktionary_revision": 96199053,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=weep&oldid=96199053#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-weep.ogg",
+      "requested_file_title": "File:en-us-weep.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-weep.ogg",
+      "description_revision": 1229172333,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-weep.ogg&oldid=1229172333",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/En-us-weep.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2005-11-16T07:20:24Z",
+      "original_path": "assets/audio/originals/weep/01_En-us-weep.ogg",
+      "local_path": "audio/weep/01_En-us-weep.ogg",
+      "playback_path": "assets/audio/playback/weep-01.mp3",
+      "expected_bytes": 10392,
+      "expected_sha1": "b34496f35b55a412c1698726cf77b40e9d3df85b",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2005-11-16 07:20:24",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-weep",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the term in US English",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2005-11-15",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "f91819024b7fad888447c34c58f0d33b882d910bdb64f04a96910079a6529696",
+      "playback_sha256": "27a1823d68543d1ec6a1c7f8cb33d72399052651d9c6c7e0e7731572217f0240",
+      "playback_bytes": 8104,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.615329"
+        }
+      },
+      "duration_seconds": 0.615329,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "whip-01",
+      "word": "whip",
+      "pair_words": [
+        "weep",
+        "whip"
+      ],
+      "pair_index_in_supplement": 3,
+      "vowel_group": "ɪ",
+      "target_ipa": "wɪp",
+      "wiktionary_label": "Audio (Southern England):",
+      "display_label": "Audio (Southern England):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/whip#English",
+      "wiktionary_revision": 95462580,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=whip&oldid=95462580#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:LL-Q1860 (eng)-Vealhurl-whip.wav",
+      "requested_file_title": "File:LL-Q1860 (eng)-Vealhurl-whip.wav",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-whip.wav",
+      "description_revision": 909768692,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3ALL-Q1860+%28eng%29-Vealhurl-whip.wav&oldid=909768692",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/LL-Q1860_%28eng%29-Vealhurl-whip.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2023-02-12T19:26:31Z",
+      "original_path": "assets/audio/originals/whip/01_LL-Q1860_(eng)-Vealhurl-whip.wav",
+      "local_path": "audio/whip/01_LL-Q1860_(eng)-Vealhurl-whip.wav",
+      "playback_path": "assets/audio/playback/whip-01.mp3",
+      "expected_bytes": 76588,
+      "expected_sha1": "11313cba0b7c060e1726f04d56b94e16549597ec",
+      "original_mime": "audio/wav",
+      "license_name": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator_md": "Speaker: [Vealhurl](https://lingualibre.org/wiki/Q206227); Recorder: [Vealhurl](https://commons.wikimedia.org/wiki/User:Vealhurl)",
+      "creator_text": "Speaker: Vealhurl; Recorder: Vealhurl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work ([Lingua Libre](https://lingualibre.org/wiki/Q868272))",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "CC BY-SA 4.0",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/4.0"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2023-02-12 19:26:31",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "LL-Q1860 (eng)-Vealhurl-whip",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Lingua Libre pronunciation by Vealhurl|Lingua Libre pronunciation-eng",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<span class=\"plainlinks\">Audio pronunciation file from the <b><a rel=\"nofollow\" class=\"external text\" href=\"https://lingualibre.org\">Lingua Libre</a></b> <span typeof=\"mw:File\"><a href=\"https://lingualibre.org\" rel=\"nofollow\"><img alt=\"Lingua Libre\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lingualibre-logo-no-text.svg/40px-Lingualibre-logo-no-text.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lingualibre-logo-no-text.svg/60px-Lingualibre-logo-no-text.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"185\" data-file-height=\"185\"></a></span> project. </span>",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2023-02-12",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span> (<a href=\"//lingualibre.org/wiki/Q868272\" class=\"extiw\" title=\"lingualibre:Q868272\">Lingua Libre</a>)",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<ul><li>Speaker: <a href=\"//lingualibre.org/wiki/Q206227\" class=\"extiw\" title=\"lingualibre:Q206227\">Vealhurl</a></li>\n<li>Recorder: <a href=\"//commons.wikimedia.org/wiki/User:Vealhurl\" title=\"User:Vealhurl\">Vealhurl</a></li></ul>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "e51d529fff56305182f3ef1716040cba499040bdf6305fd9120cef9d69025627",
+      "playback_sha256": "221ee5bd2f0ba9bdfb536a74a4f8881f6208f01007fc67b6ad2376644603633a",
+      "playback_bytes": 11900,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.797333"
+        }
+      },
+      "duration_seconds": 0.797333,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "Speaker: <a href=\"https://lingualibre.org/wiki/Q206227\">Vealhurl</a>; Recorder: <a href=\"https://commons.wikimedia.org/wiki/User:Vealhurl\">Vealhurl</a>",
+      "source_credit_html": "Own work (<a href=\"https://lingualibre.org/wiki/Q868272\">Lingua Libre</a>)",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "whip-02",
+      "word": "whip",
+      "pair_words": [
+        "weep",
+        "whip"
+      ],
+      "pair_index_in_supplement": 3,
+      "vowel_group": "ɪ",
+      "target_ipa": "wɪp",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/whip#English",
+      "wiktionary_revision": 95462580,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=whip&oldid=95462580#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-whip.ogg",
+      "requested_file_title": "File:en-us-whip.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-whip.ogg",
+      "description_revision": 1229172720,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-whip.ogg&oldid=1229172720",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/En-us-whip.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2005-11-16T07:46:35Z",
+      "original_path": "assets/audio/originals/whip/02_En-us-whip.ogg",
+      "local_path": "audio/whip/02_En-us-whip.ogg",
+      "playback_path": "assets/audio/playback/whip-02.mp3",
+      "expected_bytes": 18136,
+      "expected_sha1": "5659abb9f109f41d16abc1c3582177dbb21541a1",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2005-11-16 07:46:35",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-whip",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the term in US English",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2005-11-15",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "76260207a91ecd6bd04bd88687d4f6cc9c205a8341ae0778a961217d61438d20",
+      "playback_sha256": "d4753e6d69f1ace1a66154368655ed7d8b45369a2d3500a5073c825b4cbdc932",
+      "playback_bytes": 16349,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.369977"
+        }
+      },
+      "duration_seconds": 1.369977,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "green-01",
+      "word": "green",
+      "pair_words": [
+        "green",
+        "grin"
+      ],
+      "pair_index_in_supplement": 4,
+      "vowel_group": "i",
+      "target_ipa": "ɡɹiːn",
+      "wiktionary_label": "Audio (Received Pronunciation):",
+      "display_label": "Audio (Received Pronunciation):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/green#English",
+      "wiktionary_revision": 96219404,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=green&oldid=96219404#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:LL-Q1860 (eng)-Back ache-green.wav",
+      "requested_file_title": "File:LL-Q1860 (eng)-Back ache-green.wav",
+      "description_url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Back_ache-green.wav",
+      "description_revision": 748405194,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3ALL-Q1860+%28eng%29-Back+ache-green.wav&oldid=748405194",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/LL-Q1860_%28eng%29-Back_ache-green.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2020-03-24T12:29:25Z",
+      "original_path": "assets/audio/originals/green/01_LL-Q1860_(eng)-Back_ache-green.wav",
+      "local_path": "audio/green/01_LL-Q1860_(eng)-Back_ache-green.wav",
+      "playback_path": "assets/audio/playback/green-01.mp3",
+      "expected_bytes": 92972,
+      "expected_sha1": "95b46169afb96a595915b63a681ecf14b5893908",
+      "original_mime": "audio/wav",
+      "license_name": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator_md": "Speaker: [Back ache](https://lingualibre.org/wiki/Q113883); Recorder: [Back ache](https://commons.wikimedia.org/wiki/User:Back_ache)",
+      "creator_text": "Speaker: Back ache; Recorder: Back ache",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work ([Lingua Libre](https://lingualibre.org/wiki/Q119132))",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "CC BY-SA 4.0",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/4.0"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2020-03-24 12:29:25",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "LL-Q1860 (eng)-Back ache-green",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Lingua Libre pronunciation-eng|Lingua Libre pronunciation by Back ache",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<span class=\"plainlinks\">Audio pronunciation file from the <b><a rel=\"nofollow\" class=\"external text\" href=\"https://lingualibre.org\">Lingua Libre</a></b> <span typeof=\"mw:File\"><a href=\"https://lingualibre.org\" rel=\"nofollow\"><img alt=\"Lingua Libre\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lingualibre-logo-no-text.svg/40px-Lingualibre-logo-no-text.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lingualibre-logo-no-text.svg/60px-Lingualibre-logo-no-text.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"185\" data-file-height=\"185\"></a></span> project. </span>",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-04-09",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span> (<a href=\"//lingualibre.org/wiki/Q119132\" class=\"extiw\" title=\"lingualibre:Q119132\">Lingua Libre</a>)",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<ul><li>Speaker: <a href=\"//lingualibre.org/wiki/Q113883\" class=\"extiw\" title=\"lingualibre:Q113883\">Back ache</a></li>\n<li>Recorder: <a href=\"//commons.wikimedia.org/wiki/User:Back_ache\" title=\"User:Back ache\">Back ache</a></li></ul>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "65414aa3d96dace1491019bbce157f9cca291b3622c1aabeb98f3ead601a1449",
+      "playback_sha256": "7e7f405ac6f5efb9bebd423560a595cedfc6f3bc408e58c0a10750ad7c026f94",
+      "playback_bytes": 9620,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.968000"
+        }
+      },
+      "duration_seconds": 0.968,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "Speaker: <a href=\"https://lingualibre.org/wiki/Q113883\">Back ache</a>; Recorder: <a href=\"https://commons.wikimedia.org/wiki/User:Back_ache\">Back ache</a>",
+      "source_credit_html": "Own work (<a href=\"https://lingualibre.org/wiki/Q119132\">Lingua Libre</a>)",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "green-02",
+      "word": "green",
+      "pair_words": [
+        "green",
+        "grin"
+      ],
+      "pair_index_in_supplement": 4,
+      "vowel_group": "i",
+      "target_ipa": "ɡɹiːn",
+      "wiktionary_label": "Audio (UK):",
+      "display_label": "Audio (UK):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/green#English",
+      "wiktionary_revision": 96219404,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=green&oldid=96219404#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-uk-green.ogg",
+      "requested_file_title": "File:En-uk-green.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-uk-green.ogg",
+      "description_revision": 1229078452,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-uk-green.ogg&oldid=1229078452",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/En-uk-green.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2010-01-18T23:09:02Z",
+      "original_path": "assets/audio/originals/green/02_En-uk-green.ogg",
+      "local_path": "audio/green/02_En-uk-green.ogg",
+      "playback_path": "assets/audio/playback/green-02.mp3",
+      "expected_bytes": 15437,
+      "expected_sha1": "c0b2fa9cd8807e3557d085b683193c68466692ce",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "creator_md": "Association Shtooka, Judith Franck",
+      "creator_text": "Association Shtooka, Judith Franck",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "[Shtooka Project](https://commons.wikimedia.org/wiki/Commons:Shtooka)",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "CC BY 3.0 us",
+          "links": [
+            "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution 3.0 United States license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. https://creativecommons.org/licenses/by/3.0/us/deed.enCC BY 3.0 usCreative Commons Attribution 3.0 ustruetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2010-01-18 23:09:02",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-uk-green",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "British English pronunciation|Audio files from Shtooka Project (English)",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of word \"green\" in English language. Female voice. Speaker from London, England.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2009-11-07",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/Commons:Shtooka\" title=\"Commons:Shtooka\">Shtooka Project</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Association Shtooka, Judith Franck",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://packs.shtooka.net/eng-balm-judith/readme.txt\">http://packs.shtooka.net/eng-balm-judith/readme.txt</a>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY 3.0 us",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution 3.0 us",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-3.0-us",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "dfce21c2cb34f764841c359bd3828bb42750897bd4b5b05d5984591b7d414344",
+      "playback_sha256": "619da142848da70bf1c3b062557b90a2ca2c90c961f86de7342442b75d5ee44f",
+      "playback_bytes": 15462,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.200000"
+        }
+      },
+      "duration_seconds": 1.2,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "Association Shtooka, Judith Franck",
+      "source_credit_html": "<a href=\"https://commons.wikimedia.org/wiki/Commons:Shtooka\">Shtooka Project</a>",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "green-03",
+      "word": "green",
+      "pair_words": [
+        "green",
+        "grin"
+      ],
+      "pair_index_in_supplement": 4,
+      "vowel_group": "i",
+      "target_ipa": "ɡɹiːn",
+      "wiktionary_label": "Audio (Australia):",
+      "display_label": "Audio (Australia):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/green#English",
+      "wiktionary_revision": 96219404,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=green&oldid=96219404#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-au-green.ogg",
+      "requested_file_title": "File:En-au-green.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-au-green.ogg",
+      "description_revision": 1229035279,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-au-green.ogg&oldid=1229035279",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/En-au-green.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2019-01-16T23:14:02Z",
+      "original_path": "assets/audio/originals/green/03_En-au-green.ogg",
+      "local_path": "audio/green/03_En-au-green.ogg",
+      "playback_path": "assets/audio/playback/green-03.mp3",
+      "expected_bytes": 21457,
+      "expected_sha1": "1cb23e6934958fd1e035259b185ea21a5519c702",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator_md": "[Commander Keane](https://commons.wikimedia.org/wiki/User:Commander_Keane)",
+      "creator_text": "Commander Keane",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "CC BY-SA 4.0",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/4.0"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2019-01-16 23:14:02",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-au-green",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Australian English pronunciation|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation in English of \"green\". Male, Australian accent.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-01-17",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Commander_Keane\" title=\"User:Commander Keane\">Commander Keane</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "7536e75b9150b9777fa914af42c62fd0f5e41d2cacc77aea4a23979caea543be",
+      "playback_sha256": "d602343dcf9d8310277950b5d3ff889f191a867a8df39b057bfc8ef91bda38d1",
+      "playback_bytes": 19813,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "1.609252"
+        }
+      },
+      "duration_seconds": 1.609252,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Commander_Keane\">Commander Keane</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "green-04",
+      "word": "green",
+      "pair_words": [
+        "green",
+        "grin"
+      ],
+      "pair_index_in_supplement": 4,
+      "vowel_group": "i",
+      "target_ipa": "ɡɹiːn",
+      "wiktionary_label": "Audio (General American):",
+      "display_label": "Audio (General American):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/green#English",
+      "wiktionary_revision": 96219404,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=green&oldid=96219404#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-green.ogg",
+      "requested_file_title": "File:En-us-green.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-green.ogg",
+      "description_revision": 1229135679,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-green.ogg&oldid=1229135679",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/En-us-green.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2006-06-13T04:37:42Z",
+      "original_path": "assets/audio/originals/green/04_En-us-green.ogg",
+      "local_path": "audio/green/04_En-us-green.ogg",
+      "playback_path": "assets/audio/playback/green-04.mp3",
+      "expected_bytes": 15560,
+      "expected_sha1": "388447e37d0fb3b0552aa04e7e8bbe7337c7abe3",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2006-06-13 04:37:42",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-green",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the term in US English",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2006-06-12",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "d561ededd5c6be0de12e0904a2d19200c8dc5502df474f8cd5137541bef52596",
+      "playback_sha256": "fcf96ca7a39ee81a2054cca76cdad5033df983ac654d110e3cf6c1216d289613",
+      "playback_bytes": 13758,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "0.719819"
+        }
+      },
+      "duration_seconds": 0.719819,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "grin-01",
+      "word": "grin",
+      "pair_words": [
+        "green",
+        "grin"
+      ],
+      "pair_index_in_supplement": 4,
+      "vowel_group": "ɪ",
+      "target_ipa": "ɡɹɪn",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/grin#English",
+      "wiktionary_revision": 96569907,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=grin&oldid=96569907#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-grin.ogg",
+      "requested_file_title": "File:en-us-grin.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-grin.ogg",
+      "description_revision": 1229135749,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-grin.ogg&oldid=1229135749",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/En-us-grin.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2007-08-30T04:17:14Z",
+      "original_path": "assets/audio/originals/grin/01_En-us-grin.ogg",
+      "local_path": "audio/grin/01_En-us-grin.ogg",
+      "playback_path": "assets/audio/playback/grin-01.mp3",
+      "expected_bytes": 13688,
+      "expected_sha1": "963d160f6b545a14ac9f4065fc3759b8997fc5dd",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Neskaya](https://commons.wikimedia.org/wiki/User:Neskaya)",
+      "creator_text": "Neskaya",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Self, recorded using the program 'Shtooka'.",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2007-08-30 04:17:14",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-grin",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Audio pronunciation of the term 'grin' in United States English.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2007-08-30",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "Self, recorded using the program 'Shtooka'.",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Neskaya\" title=\"User:Neskaya\">Neskaya</a>",
+          "source": "commons-desc-page"
+        },
+        "Permission": {
+          "value": "Dual licensed per GFDL Version 1.2 or later / Creative Commons Attribution ShareAlike license versions 2.5, 2.0, and 1.0 as noted.",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "64856d36366ba51b31622ca14f7d311b78d4499f1c3eebc92bdf2e3aa6c7fc90",
+      "playback_sha256": "4a1b184a91e57282edcd75c743befd414f00c35deed524d9b9156a40c4d8d0c3",
+      "playback_bytes": 14211,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "1.150000"
+        }
+      },
+      "duration_seconds": 1.15,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Neskaya\">Neskaya</a>",
+      "source_credit_html": "Self, recorded using the program &#x27;Shtooka&#x27;.",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "teen-01",
+      "word": "teen",
+      "pair_words": [
+        "teen",
+        "tin"
+      ],
+      "pair_index_in_supplement": 5,
+      "vowel_group": "i",
+      "target_ipa": "tiːn",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/teen#English",
+      "wiktionary_revision": 96392881,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=teen&oldid=96392881#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-teen.ogg",
+      "requested_file_title": "File:en-us-teen.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-teen.ogg",
+      "description_revision": 1229167075,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-teen.ogg&oldid=1229167075",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/En-us-teen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2005-06-14T17:50:22Z",
+      "original_path": "assets/audio/originals/teen/01_En-us-teen.ogg",
+      "local_path": "audio/teen/01_En-us-teen.ogg",
+      "playback_path": "assets/audio/playback/teen-01.mp3",
+      "expected_bytes": 9958,
+      "expected_sha1": "d8ca9d44eda03a10a30d63cdf89ae77742467640",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2005-06-14 17:50:22",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-teen",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|License migration completed",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the word 'teen' in US English",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2005-06-14",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "2b502f720858c5b21665203eb63202e161fde8e46435ac11c5ac269d7455e35f",
+      "playback_sha256": "a0874fb9f78498e9664489ed0abe99c479533bd9fbe9af52307c3b1f186ea936",
+      "playback_bytes": 7270,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.522449"
+        }
+      },
+      "duration_seconds": 0.522449,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "tin-01",
+      "word": "tin",
+      "pair_words": [
+        "teen",
+        "tin"
+      ],
+      "pair_index_in_supplement": 5,
+      "vowel_group": "ɪ",
+      "target_ipa": "tɪn",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/tin#English",
+      "wiktionary_revision": 96655212,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=tin&oldid=96655212#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-tin.ogg",
+      "requested_file_title": "File:en-us-tin.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-tin.ogg",
+      "description_revision": 1229168087,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-tin.ogg&oldid=1229168087",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/En-us-tin.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2006-09-22T03:02:42Z",
+      "original_path": "assets/audio/originals/tin/01_En-us-tin.ogg",
+      "local_path": "audio/tin/01_En-us-tin.ogg",
+      "playback_path": "assets/audio/playback/tin-01.mp3",
+      "expected_bytes": 10813,
+      "expected_sha1": "02e6f54ca1185d549f00d36cf3131f544eafe631",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "File-page description explicitly says recorded by Dvortygirl.",
+      "source_credit_md": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2006-09-22 03:02:42",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-tin",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|Tin|CC-BY-SA-2.5,2.0,1.0|Files with no machine-readable source|License migration redundant|Self-published work|Assumed own work|English pronunciation of chemical elements",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the term in US English, recorded by <a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>, 21 September 2006",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "22 September 2006 (original upload date)",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a> assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "7853c138a4fbf10396eba9172367c15660635ae2ebc3e8c14842c4f058353662",
+      "playback_sha256": "e7b6dbba4633a58435ef8addc9d229c567930e0b1741e03429be2f51ec6fd55e",
+      "playback_bytes": 8262,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.638549"
+        }
+      },
+      "duration_seconds": 0.638549,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "No machine-readable author provided. <a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a> assumed (based on copyright claims).",
+      "source_credit_html": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "tin-02",
+      "word": "tin",
+      "pair_words": [
+        "teen",
+        "tin"
+      ],
+      "pair_index_in_supplement": 5,
+      "vowel_group": "ɪ",
+      "target_ipa": "tɪn",
+      "wiktionary_label": "Audio (UK):",
+      "display_label": "Accent unverified (Wiktionary: UK; Commons: U.S. English)",
+      "review_flags": [
+        "Accent label conflict: Wiktionary says UK; Commons categorises this as U.S. English. Treat the accent as unverified.",
+        "Short legacy recording (about 0.73 seconds); retain for listening review."
+      ],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/tin#English",
+      "wiktionary_revision": 96655212,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=tin&oldid=96655212#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-tin.ogg",
+      "requested_file_title": "File:En-tin.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-tin.ogg",
+      "description_revision": 1229074835,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-tin.ogg&oldid=1229074835",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/En-tin.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2004-11-06T15:20:25Z",
+      "original_path": "assets/audio/originals/tin/02_En-tin.ogg",
+      "local_path": "audio/tin/02_En-tin.ogg",
+      "playback_path": "assets/audio/playback/tin-02.mp3",
+      "expected_bytes": 12119,
+      "expected_sha1": "331a255b18ad663c5a51a665d1bbc9b963860972",
+      "original_mime": "application/ogg",
+      "license_name": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:En-tin.ogg",
+      "creator_md": "[Muke Tever (Muke)](https://commons.wikimedia.org/wiki/User:Muke)",
+      "creator_text": "Muke Tever (Muke)",
+      "creator_evidence": "File-page prose identifies Muke Tever's voice; public-domain release names Muke.",
+      "source_credit_md": "",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "Public domain",
+          "links": [],
+          "attribution_required": [
+            "false"
+          ],
+          "attribution_text": [],
+          "text": "Public domainPublic domainfalsefalse"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2004-11-06 15:20:25",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-tin",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|Tin|PD-user|Files with no machine-readable author|Files with no machine-readable source|Media missing infobox template|English pronunciation of chemical elements",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "b9b3ddcb53a6180676e3a14f08089ffca1f46dd4d52817a24e08e44e9e5a3fb1",
+      "playback_sha256": "48ccf908442128fb80e871464cdc4804cd846c83851793dca681e4a39499a2c5",
+      "playback_bytes": 9461,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.731429"
+        }
+      },
+      "duration_seconds": 0.731429,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Muke\">Muke Tever (Muke)</a>",
+      "source_credit_html": "",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "reap-01",
+      "word": "reap",
+      "pair_words": [
+        "reap",
+        "rip"
+      ],
+      "pair_index_in_supplement": 6,
+      "vowel_group": "i",
+      "target_ipa": "ɹiːp",
+      "wiktionary_label": "Audio (General American):",
+      "display_label": "Audio (General American):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/reap#English",
+      "wiktionary_revision": 96754821,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=reap&oldid=96754821#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-reap.ogg",
+      "requested_file_title": "File:En-us-reap.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-reap.ogg",
+      "description_revision": 1229157841,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-reap.ogg&oldid=1229157841",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/En-us-reap.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2005-11-16T07:20:42Z",
+      "original_path": "assets/audio/originals/reap/01_En-us-reap.ogg",
+      "local_path": "audio/reap/01_En-us-reap.ogg",
+      "playback_path": "assets/audio/playback/reap-01.mp3",
+      "expected_bytes": 10412,
+      "expected_sha1": "d4f993903b1d74a5356b3627c7f55d0232559c10",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2005-11-16 07:20:42",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-reap",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the term in US English",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2005-11-15",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "d8bce45d62c206e8ee9b86235addcff7c52e11a29d9d18819676d0c672d1f2f7",
+      "playback_sha256": "0d96b3a7509ecf354968092b55db496a857e6aa94ac93cc52884ab1b32bdc56e",
+      "playback_bytes": 7897,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.603719"
+        }
+      },
+      "duration_seconds": 0.603719,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "rip-01",
+      "word": "rip",
+      "pair_words": [
+        "reap",
+        "rip"
+      ],
+      "pair_index_in_supplement": 6,
+      "vowel_group": "ɪ",
+      "target_ipa": "ɹɪp",
+      "wiktionary_label": "Audio (US):",
+      "display_label": "Audio (US):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/rip#English",
+      "wiktionary_revision": 96600309,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=rip&oldid=96600309#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-us-rip.ogg",
+      "requested_file_title": "File:en-us-rip.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-us-rip.ogg",
+      "description_revision": 1193670958,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-us-rip.ogg&oldid=1193670958",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/En-us-rip.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2005-11-16T07:47:18Z",
+      "original_path": "assets/audio/originals/rip/01_En-us-rip.ogg",
+      "local_path": "audio/rip/01_En-us-rip.ogg",
+      "playback_path": "assets/audio/playback/rip-01.mp3",
+      "expected_bytes": 9160,
+      "expected_sha1": "cbd98560292a9a259ec111bbb8c9ea089472c292",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "creator_md": "[Dvortygirl](https://commons.wikimedia.org/wiki/User:Dvortygirl)",
+      "creator_text": "Dvortygirl",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "GFDL",
+          "links": [
+            "http://www.gnu.org/copyleft/fdl.html"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled GNU Free Documentation License.http://www.gnu.org/copyleft/fdl.htmlGFDLGNU Free Documentation Licensetruetrue"
+        },
+        {
+          "short_name": "CC BY-SA 3.0",
+          "links": [
+            "http://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. This licensing tag was added to this file as part of the GFDL licensing update.http://creativecommons.org/licenses/by-sa/3.0/CC BY-SA 3.0Creative Commons Attribution-Share Alike 3.0truetrue"
+        },
+        {
+          "short_name": "CC BY-SA 2.5",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/2.5"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic, 2.0 Generic and 1.0 Generic license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/2.5CC BY-SA 2.5 Creative Commons Attribution-Share Alike 2.5 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2005-11-16 07:47:18",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-us-rip",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "U.S. English pronunciation|GFDL|CC-BY-SA-2.5,2.0,1.0|License migration redundant|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation of the term in US English",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2005-11-15",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "dc59980fde0956ea607b65d2e582f648d9cff4877b9398382a59cd24e98f0370",
+      "playback_sha256": "683dff9b7b911a87787a47136b6d6475174bc1c5170264991407052fcdf044c4",
+      "playback_bytes": 6592,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "0.487619"
+        }
+      },
+      "duration_seconds": 0.487619,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Dvortygirl\">Dvortygirl</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
+    },
+    {
+      "id": "rip-02",
+      "word": "rip",
+      "pair_words": [
+        "reap",
+        "rip"
+      ],
+      "pair_index_in_supplement": 6,
+      "vowel_group": "ɪ",
+      "target_ipa": "ɹɪp",
+      "wiktionary_label": "Audio (Australia):",
+      "display_label": "Audio (Australia):",
+      "review_flags": [],
+      "wiktionary_entry": "https://en.wiktionary.org/wiki/rip#English",
+      "wiktionary_revision": 96600309,
+      "wiktionary_permalink": "https://en.wiktionary.org/w/index.php?title=rip&oldid=96600309#English",
+      "wiktionary_headings": [
+        "English",
+        "Pronunciation"
+      ],
+      "additional_listings": [],
+      "original_file_title": "File:En-au-rip.ogg",
+      "requested_file_title": "File:en-au-rip.ogg",
+      "description_url": "https://commons.wikimedia.org/wiki/File:En-au-rip.ogg",
+      "description_revision": 1229052313,
+      "description_permalink": "https://commons.wikimedia.org/w/index.php?title=File%3AEn-au-rip.ogg&oldid=1229052313",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/En-au-rip.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_upload_timestamp": "2019-01-07T06:21:18Z",
+      "original_path": "assets/audio/originals/rip/02_En-au-rip.ogg",
+      "local_path": "audio/rip/02_En-au-rip.ogg",
+      "playback_path": "assets/audio/playback/rip-02.mp3",
+      "expected_bytes": 15938,
+      "expected_sha1": "a9ca4f3ddf6341c87cbdc8684ebd58a992554b32",
+      "original_mime": "application/ogg",
+      "license_name": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "creator_md": "[Commander Keane](https://commons.wikimedia.org/wiki/User:Commander_Keane)",
+      "creator_text": "Commander Keane",
+      "creator_evidence": "Artist field on the Commons file-description page.",
+      "source_credit_md": "Own work",
+      "explicit_attribution_md": "",
+      "license_alternatives_as_rendered": [
+        {
+          "short_name": "CC BY-SA 4.0",
+          "links": [
+            "https://creativecommons.org/licenses/by-sa/4.0"
+          ],
+          "attribution_required": [
+            "true"
+          ],
+          "attribution_text": [],
+          "text": "This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue"
+        }
+      ],
+      "source_extmetadata": {
+        "DateTime": {
+          "value": "2019-01-07 06:21:18",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "En-au-rip",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Australian English pronunciation|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Pronunciation in English of \"rip\". Male, Australian accent.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-01-07",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Commander_Keane\" title=\"User:Commander Keane\">Commander Keane</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "original_changes": "None; original file bytes preserved. Local filename and path only.",
+      "playback_changes": "Transcoded to MP3 using FFmpeg/libmp3lame quality 3; embedded metadata removed. No trimming, gain adjustment, denoising or pitch/time changes.",
+      "original_sha256": "2d52d9d8367202f593be0f841c12d661b4bfae172cb09aacb409771d494c65a4",
+      "playback_sha256": "dae6c2248ff88fd33128f948e1acee5371eb56d236fea6b4904e40d13d35ce4a",
+      "playback_bytes": 13657,
+      "original_probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "1.083537"
+        }
+      },
+      "duration_seconds": 1.083537,
+      "verified_repository_sha1": true,
+      "verified_original_size": true,
+      "verified_mp3_decoding": true,
+      "creator_html": "<a href=\"https://commons.wikimedia.org/wiki/User:Commander_Keane\">Commander Keane</a>",
+      "source_credit_html": "Own work",
+      "explicit_attribution_html": ""
     }
-  ]
+  ],
+  "source_snapshots": {
+    "original_pairs": "2026-12-26",
+    "new_pairs": "2026-12-30"
+  }
 }
