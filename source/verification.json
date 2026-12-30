@@ -388,5 +388,99 @@
       "README.md",
       "source/verification.json"
     ]
+  },
+  "mouth_layer_revision": {
+    "date": "2026-12-30",
+    "description": "Approved curly-haired head shared as one PNG, with separate SVG tongue/teeth/palate overlays stacked by responsive CSS grid.",
+    "head": {
+      "file": "assets/images/mouth-head.png",
+      "pixels": [
+        550,
+        460
+      ],
+      "logical_frame": [
+        275,
+        230
+      ],
+      "sha256": "9d9a65df009d65344713f1ce0b1e41c1238b0cb1ee48e4119439372ae9fd976d"
+    },
+    "overlays": [
+      {
+        "file": "assets/images/mouth-i.svg",
+        "sha256": "0ab41e345bc2bd74cc050706774d7c55a3d8caecdcb5ef4b92ca7f8af8d21a74",
+        "approved_source_sha256": "4c1580a11024cc932f66f3afe8cdcf5594a22272fd246228e52b0b437f23178e",
+        "anatomical_paths_and_cavity_clip_unchanged": true
+      },
+      {
+        "file": "assets/images/mouth-small-i.svg",
+        "sha256": "2a3684f24bd94680af5a6b82c05315dc94c610ea6c1670812309647aa70461ad",
+        "approved_source_sha256": "56f972c0fd8099c50991ae165ef47343f6828b690dbdec4da0d63b5ab114b7cb",
+        "anatomical_paths_and_cavity_clip_unchanged": true
+      }
+    ],
+    "accessibility": "One labelled composite image per vowel; component images have empty alt text and are hidden from assistive technology.",
+    "layout": {
+      "desktop_height": 224,
+      "tablet_height": 205,
+      "mobile_height": 196,
+      "max_width": 300,
+      "layers": "Both layers share one CSS grid cell and object-fit: contain."
+    },
+    "image_validation": {
+      "passed": true,
+      "method": "PNG/SVG compositing and DOM inspection, not browser rendering",
+      "comparisons": 24,
+      "tested_image_boxes": [
+        [
+          275,
+          230
+        ],
+        [
+          550,
+          460
+        ],
+        [
+          300,
+          224
+        ],
+        [
+          260,
+          205
+        ],
+        [
+          232,
+          196
+        ],
+        [
+          202,
+          196
+        ]
+      ],
+      "backgrounds": [
+        "dark",
+        "light"
+      ],
+      "max_mean_channel_difference_out_of_255": 1.2788,
+      "note": "Minor head-edge resampling differences are expected when exporting the shared PNG; anatomical vector paths are compared exactly."
+    },
+    "functional_checks": "Passed: 12000 deterministic game rounds covering all 20 pairs, 40 words and 61 recordings; playback, answers, comparison, score/reset, errors, practice search/variants, all six section routes, tab keyboard navigation, direct links and theme preferences.",
+    "package_checks": {
+      "local_html_links": 212,
+      "svg_xml_and_clip_references": "passed",
+      "unchanged_original_recordings": 61,
+      "unchanged_playback_files": 61,
+      "audio_metadata_credits_tables_and_word_atlas": "Unchanged from previous package; only the mouth-diagram description changed on the credits page."
+    },
+    "browser_preview": "No rendered browser preview performed for this revision; image compositing, CSS sizing constraints and DOM interactions checked.",
+    "changed_files": [
+      "README.md",
+      "assets/images/mouth-head.png",
+      "assets/images/mouth-i.svg",
+      "assets/images/mouth-small-i.svg",
+      "credits.html",
+      "css/intro.css",
+      "index.html",
+      "source/verification.json"
+    ]
   }
 }

@@ -24,7 +24,9 @@
 .vowel-word { background: var(--vowel-soft); color: var(--vowel-accent); border-radius: 30px; padding: 8px 15px; font-size: 14px; white-space: nowrap; }
 .vowel-word strong { font-weight: 700; }
 .vowel-card figure { text-align: center; margin: 12px 0 18px; }
-.vowel-card figure img { display: block; width: 100%; max-width: 300px; height: 224px; object-fit: contain; margin: 0 auto; }
+/* Both layers use the same 275 x 230 frame and the same fitted image box. */
+.mouth-diagram { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); width: 100%; max-width: 300px; height: 224px; margin: 0 auto; }
+.mouth-diagram > img { grid-area: 1 / 1; display: block; width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: contain; }
 .vowel-card figcaption { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13px; font-weight: 650; color: var(--vowel-accent); }
 .tongue-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #9fbea3; flex: 0 0 auto; }
 .vowel-short .tongue-dot { background: #ee9b87; }
@@ -72,7 +74,7 @@
   .vowel-badge { display: none; }
   .welcome-hero { gap: 20px; }
   .vowel-card { padding: 21px; }
-  .vowel-card figure img { height: 205px; }
+  .mouth-diagram { height: 205px; }
   .intro-pair .word-play { gap: 11px; padding-inline: 17px; }
 }
 @media (max-width: 620px) {
@@ -87,7 +89,7 @@
   .vowel-cards { grid-template-columns: 1fr; gap: 17px; }
   .vowel-card { padding: 22px; }
   .vowel-card figure { margin-block: 9px 16px; }
-  .vowel-card figure img { height: 196px; }
+  .mouth-diagram { height: 196px; }
   .vowel-card h3 { font-size: 43px; }
   .spelling-strip { justify-content: flex-start; gap: 18px; }
   .spelling-label { margin-right: auto; }
