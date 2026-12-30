@@ -115,5 +115,45 @@
     "button_background": "#f4b64f",
     "button_text_colour": "#39240d",
     "validation": "Browser checked on laptop and phone in dark mode and on laptop in light mode; no horizontal overflow; button opens the guessing activity"
+  },
+  "branding_revision": {
+    "date": "2026-12-27",
+    "title": "Beach or Bitch?",
+    "archive_name": "beach_bitch.zip",
+    "header_logo": "assets/images/beach-bitch-logo.png",
+    "logo_dimensions": [
+      512,
+      512
+    ],
+    "favicon_dimensions": [
+      64,
+      64
+    ],
+    "apple_touch_icon_dimensions": [
+      180,
+      180
+    ],
+    "preamble_pair": [
+      "beach",
+      "bitch"
+    ],
+    "hero_pair": [
+      "beach",
+      "bitch"
+    ],
+    "hero_ipa": [
+      "/biːtʃ/",
+      "/bɪtʃ/"
+    ],
+    "word_atlas_sha256": "73f465967bcc9186e05c18e059f20e32e8bb990ddcf8140005f3124fe8e89b8c",
+    "validation": [
+      "DOM branding and hero assertions passed",
+      "Existing 12000-round and interaction checks passed",
+      "Existing dark/light theme checks passed",
+      "All local HTML asset and document links exist",
+      "All 122 original and playback audio files match previous release",
+      "Six requested audio exclusions retained"
+    ],
+    "visual_browser_preview": "Not run: browser executable unavailable and browser download blocked in this session."
   }
 }

@@ -27,7 +27,6 @@
 :root[data-theme="dark"] body::before { background: radial-gradient(ellipse at 70% 20%, #44335928, transparent 70%); }
 :root[data-theme="dark"] a:hover { color: #e6dcfc; }
 :root[data-theme="dark"] .skip-link { background: #25283b; }
-:root[data-theme="dark"] .brand-symbol { background: #7560bd; }
 :root[data-theme="dark"] .header-note { border-left-color: #3a3c50; }
 :root[data-theme="dark"] .credits-link { color: #b8b2ca; }
 :root[data-theme="dark"] .theme-toggle { background: #282b40; color: #d4c7ee; border-color: #454158; }
@@ -45,8 +44,8 @@
 :root[data-theme="dark"] .hero-orbit { background: #312a43; }
 :root[data-theme="dark"] .hero-word { background: #25283a; border-color: #514561; box-shadow: 0 12px 0 #090b141c, 0 15px 25px #0c0b1822; }
 :root[data-theme="dark"] .hero-word i { color: #b9a8d1; }
-:root[data-theme="dark"] .hero-ship { background: #302831; border-color: #59434d; }
-:root[data-theme="dark"] .hero-ship i { color: #d1aaa4; }
+:root[data-theme="dark"] .hero-short { background: #302831; border-color: #59434d; }
+:root[data-theme="dark"] .hero-short i { color: #d1aaa4; }
 :root[data-theme="dark"] .hero-star { color: #9f8cbd; }
 :root[data-theme="dark"] .star-two { color: #bd968d; }
 :root[data-theme="dark"] .hero-caption { color: #aaa0bb; }

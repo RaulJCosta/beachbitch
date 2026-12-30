@@ -39,11 +39,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-size: 23px; font-weight: 800; letter-spacing: -.9px; color: var(--ink); white-space: nowrap; }
 .brand-light { font-weight: 500; }
 .brand-dot { color: var(--purple); }
-.brand-symbol { display: flex; align-items: center; justify-content: center; gap: 3px; width: 40px; height: 40px; background: var(--purple); border-radius: 13px; transform: rotate(-6deg); }
-.brand-symbol i { display: block; width: 4px; height: 12px; border-radius: 3px; background: white; }
-.brand-symbol i:nth-child(2) { height: 23px; }
-.brand-symbol i:nth-child(3) { height: 18px; }
-.brand-symbol i:nth-child(4) { height: 9px; }
+.brand-logo { display: block; width: 60px; height: 60px; flex: 0 0 auto; object-fit: contain; }
 .header-note { color: var(--muted); font-size: 14px; padding-left: 22px; border-left: 1px solid #dedde9; }
 .credits-link { margin-left: auto; font-size: 14px; color: #585a72; text-decoration: none; border-bottom: 1px solid transparent; }
 .credits-link:hover { border-color: currentColor; }
@@ -69,9 +65,9 @@ h1 { font-size: var(--activity-title-size); line-height: 1.1; font-weight: 800; 
 .hero-word { position: relative; width: 151px; height: 195px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: white; border-radius: 24px; border: 1px solid #e5e0f0; box-shadow: 0 12px 0 #e4dff231, 0 15px 25px #4940770b; }
 .hero-word > span:not(.hero-art) { font-size: 24px; letter-spacing: -.7px; font-weight: 750; }
 .hero-word i { font-style: normal; color: #9a90b8; font-size: 13px; margin-top: 1px; }
-.hero-sheep { transform: rotate(-9deg) translateY(-9px); }
-.hero-ship { transform: rotate(9deg) translateY(14px); background: #fffcfc; border-color: #efdfdd; }
-.hero-ship i { color: #bb8b83; }
+.hero-long { transform: rotate(-9deg) translateY(-9px); }
+.hero-short { transform: rotate(9deg) translateY(14px); background: #fffcfc; border-color: #efdfdd; }
+.hero-short i { color: #bb8b83; }
 .hero-art { display: block; width: 112px; height: 110px; }
 .hero-art svg, .word-art svg { width: 100%; height: 100%; display: block; }
 .hero-star { position: absolute; color: #b7a5dc; font-size: 30px; }
@@ -231,7 +227,7 @@ kbd { font: inherit; border: 1px solid #ded8e8; background: #faf9fc; padding: 0 
   .shell { padding-inline: 20px; }
   .site-header { min-height: 88px; gap: 12px; }
   .brand { font-size: 21px; gap: 8px; }
-  .brand-symbol { width: 35px; height: 35px; border-radius: 11px; }
+  .brand-logo { width: 48px; height: 48px; }
   .credits-link { font-size: 12px; }
   .mode-nav { padding-top: 7px; }
   .mode-tab { padding-inline: 18px; font-size: 14px; }
@@ -273,8 +269,7 @@ kbd { font: inherit; border: 1px solid #ded8e8; background: #faf9fc; padding: 0 
   .shell { padding-inline: 16px; }
   .site-header { min-height: 83px; }
   .brand { font-size: 19px; gap: 7px; }
-  .brand-symbol { width: 32px; height: 32px; gap: 2px; }
-  .brand-symbol i { width: 3px; }
+  .brand-logo { width: 42px; height: 42px; }
   .credits-link { font-size: 13px; max-width: 72px; text-align: right; line-height: 1.35; }
   .mode-tabs { width: 100%; }
   .mode-tab { flex: 1; padding-inline: 9px; font-size: 14px; min-height: 44px; gap: 7px; }

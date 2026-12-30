@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171b2a">
-  <meta name="description" content="Train your ear for English sheep/ship vowels with real recordings, illustrated word pairs and a listening game.">
-  <title>Little Difference · English listening practice</title>
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Beach or bitch? Train your ear for English /iː/ and /ɪ/ with real recordings, illustrated word pairs and a listening game.">
+  <meta name="application-name" content="Beach or Bitch?">
+  <title>Beach or Bitch? · English listening practice</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" sizes="180x180">
   <script src="js/theme.js"></script>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/theme.css">
@@ -28,9 +30,9 @@
   </svg>
 
   <header class="site-header shell">
-    <a class="brand" href="index.html#practice" aria-label="Little Difference home">
-      <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <span>little<span class="brand-light">difference</span><span class="brand-dot">.</span></span>
+    <a class="brand" href="index.html#practice" aria-label="Beach or Bitch? home">
+      <img class="brand-logo" src="assets/images/beach-bitch-logo.png" alt="" width="60" height="60">
+      <span>Beach<span class="brand-light"> or </span>Bitch<span class="brand-dot">?</span></span>
     </a>
     <span class="header-note">English, one sound at a time</span>
     <div class="header-actions"><button class="theme-toggle" data-theme-toggle type="button" aria-label="Switch to light mode"><span class="theme-label">Light mode</span></button><a class="credits-link" href="credits.html">Audio &amp; credits</a></div>
@@ -54,13 +56,13 @@
         <div class="intro-copy">
           <p class="eyebrow"><span class="tiny-spark" aria-hidden="true">✦</span> A SMALL SOUND. A DIFFERENT WORD.</p>
           <h1>Train your <span class="heading-mark">ear.</span></h1>
-          <p class="intro-description">Sheep or ship? Get to know the difference.<br>Tap a word, listen closely, then try its partner.</p>
+          <p class="intro-description">Beach or bitch? Can you hear the difference?<br>Tap a word, listen closely, then try its partner.</p>
           <div class="intro-facts"><span>20 word pairs</span><span>Real human voices</span><span>No timer</span></div>
         </div>
         <div class="hero-pair" aria-hidden="true">
           <span class="hero-orbit"></span><span class="hero-star star-one">✦</span><span class="hero-star star-two">✧</span>
-          <div class="hero-word hero-sheep"><span class="hero-art" data-art="sheep"></span><span>sheep</span><i>/ʃiːp/</i></div>
-          <div class="hero-word hero-ship"><span class="hero-art" data-art="ship"></span><span>ship</span><i>/ʃɪp/</i></div>
+          <div class="hero-word hero-long"><span class="hero-art" data-art="beach"></span><span>beach</span><i>/biːtʃ/</i></div>
+          <div class="hero-word hero-short"><span class="hero-art" data-art="bitch"></span><span>bitch</span><i>/bɪtʃ/</i></div>
           <span class="hero-caption">a little listening goes a long way</span>
         </div>
       </div>
@@ -69,9 +71,9 @@
         <div><h2>The listening library</h2><p>Diamonds switch between recordings. Try them all.</p></div>
         <label class="search-field"><svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg><span class="sr-only">Find a word pair</span><input id="pair-search" type="search" placeholder="Find a pair…" autocomplete="off"></label>
       </div>
-      <div class="column-guide" aria-hidden="true"><span><b>/iː/</b> as in sheep</span><span><b>/ɪ/</b> as in ship</span></div>
+      <div class="column-guide" aria-hidden="true"><span><b>/iː/</b> as in beach</span><span><b>/ɪ/</b> as in bitch</span></div>
       <div id="pair-grid" class="pair-grid" role="list" aria-label="English minimal word pairs"></div>
-      <p id="empty-search" class="empty-state" hidden>No pair found. Try “sheep”, “ship”, or another word from the list.</p>
+      <p id="empty-search" class="empty-state" hidden>No pair found. Try “beach”, “bitch”, or another word from the list.</p>
       <div class="practice-bottom"><p>Ready to trust your ears?</p><button id="try-game" class="primary-button" type="button">Try the listening game</button></div>
     </section>
 
