@@ -89,9 +89,9 @@
 :root[data-theme="dark"] .play-label { color: #d1c3ed; }
 :root[data-theme="dark"] .play-hint { color: #b3a9c5; }
 :root[data-theme="dark"] .answer-button { background: #2d293f; border-color: #514665; color: #e2d7f3; box-shadow: 0 5px 0 #201b2d; }
-:root[data-theme="dark"] .answer-button:nth-child(2) { background: #352b34; border-color: #56404c; color: #edc9c2; box-shadow: 0 5px 0 #231d24; }
+:root[data-theme="dark"] .answer-button.tone-short { background: #352b34; border-color: #56404c; color: #edc9c2; box-shadow: 0 5px 0 #231d24; }
 :root[data-theme="dark"] .answer-button:hover:not(:disabled) { background: #39304f; }
-:root[data-theme="dark"] .answer-button:nth-child(2):hover:not(:disabled) { background: #42303a; }
+:root[data-theme="dark"] .answer-button.tone-short:hover:not(:disabled) { background: #42303a; }
 :root[data-theme="dark"] .answer-key { color: #b7a4c4; }
 :root[data-theme="dark"] .answer-button.is-correct { background: #1e3c33; color: #b6ead1; border-color: #4d9c7d; box-shadow: 0 5px 0 #152b24; }
 :root[data-theme="dark"] .answer-button.is-wrong { background: #442833; color: #f1bdca; border-color: #b56e84; box-shadow: 0 5px 0 #2c1c24; }
@@ -127,3 +127,44 @@
   .answer-button .word-ipa { font-size: 14px; }
   #credits { padding-top: 6px; }
 }
+
+/* Sage is the /iː/ cue; interface actions keep their independent purple theme. */
+:root {
+  --long-accent: #406c52;
+  --long-text: #345b44;
+  --long-bg: #e8f0e9;
+  --long-border: #b7cdbb;
+  --long-hover: #dce9df;
+  --long-playing: #d0e3d4;
+  --long-shadow: #c5d6c9;
+  --long-outline: #759e81;
+  --short-accent: #935e51;
+}
+:root[data-theme="dark"] {
+  --long-accent: #b9d7c2;
+  --long-text: #cee1d3;
+  --long-bg: #2b3c35;
+  --long-border: #4b6857;
+  --long-hover: #334a3e;
+  --long-playing: #3c5647;
+  --long-shadow: #1b2b23;
+  --long-outline: #92b9a0;
+  --short-accent: #e4b7a9;
+}
+:root .word-play.tone-long { background: var(--long-bg); color: var(--long-text); border-color: var(--long-border); box-shadow: 0 4px 0 var(--long-shadow); }
+:root .word-play.tone-long:hover { background: var(--long-hover); box-shadow: 0 6px 0 var(--long-shadow); }
+:root .word-play.tone-long:active { box-shadow: 0 1px 0 var(--long-shadow); }
+:root .word-play.tone-long.is-playing { background: var(--long-playing); outline-color: var(--long-outline); }
+:root .tone-long + .recording-picker .version-button { color: #809587; }
+:root .tone-long + .recording-picker .version-button[aria-pressed="true"] { color: var(--long-accent); }
+:root .tone-long + .recording-picker .version-button:hover { background: var(--long-bg); }
+:root .answer-button.tone-long:not(.is-correct):not(.is-wrong) { background: var(--long-bg); color: var(--long-text); border-color: var(--long-border); box-shadow: 0 5px 0 var(--long-shadow); }
+:root .answer-button.tone-long:hover:not(:disabled) { background: var(--long-hover); }
+:root .answer-button .answer-key { color: inherit; opacity: .7; }
+:root .hero-word.hero-long { background: var(--long-bg); border-color: var(--long-border); }
+:root .hero-word.hero-long i { color: var(--long-accent); }
+:root .column-guide > span:first-child b { color: var(--long-accent); }
+:root .column-guide > span:last-child b { color: var(--short-accent); }
+:root[data-theme] .vowel-badge .vowel-symbol { font-size: inherit; font-weight: inherit; letter-spacing: inherit; }
+:root[data-theme] .vowel-badge .vowel-symbol-long { color: var(--long-accent); }
+:root[data-theme] .vowel-badge .vowel-symbol-short { color: var(--short-accent); }

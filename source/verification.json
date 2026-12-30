@@ -155,5 +155,238 @@
       "Six requested audio exclusions retained"
     ],
     "visual_browser_preview": "Not run: browser executable unavailable and browser download blocked in this session."
+  },
+  "introduction_revision": {
+    "date": "2026-12-30",
+    "default_view": "intro",
+    "tabs": [
+      "Start here",
+      "Listen & learn",
+      "Test your hearing"
+    ],
+    "intro_word_pair": [
+      "beach",
+      "bitch"
+    ],
+    "intro_audio_speaker": "Dvortygirl",
+    "intro_recordings": [
+      "beach-02",
+      "bitch-01"
+    ],
+    "diagrams": "Two original simplified SVG side views; /iː/ tongue body higher and farther forward than /ɪ/.",
+    "sprite_cell_clipping": "Explicit SVG clipPath; unique per-render IDs.",
+    "functional_checks": {
+      "passed": true,
+      "checks": [
+        "intro default",
+        "no autoplay",
+        "same-speaker beach/bitch playback",
+        "both call-to-action destinations",
+        "tab transitions stop audio",
+        "three-tab roving focus and arrow/Home/End keys",
+        "hash links and invalid-hash fallback",
+        "current quiz round retained",
+        "unique sprite clipping masks",
+        "updated hearing-test labels"
+      ]
+    },
+    "regressions": "12000 deterministic rounds, all 61 variants, practice controls, replay, compare, scoring, search, error handling, dark/light preference and cross-page theme checks passed.",
+    "asset_checks": "Local references, SVG syntax, static ID uniqueness and unchanged audio/data/artwork passed.",
+    "browser_visual_preview": "Unavailable in this environment. SVG diagram renders inspected locally.",
+    "changed_files": [
+      "index.html",
+      "credits.html",
+      "js/app.js",
+      "css/intro.css",
+      "assets/images/mouth-i.svg",
+      "assets/images/mouth-small-i.svg",
+      "README.md",
+      "source/verification.json"
+    ]
+  },
+  "refinement_revision": {
+    "date": "2026-12-30",
+    "removed": "Why the name? eyebrow and old caption",
+    "new_illustration": "assets/images/dog-with-lead.png",
+    "speech_bubble": "Ruff? Someone said beach?",
+    "palette": "Sage green for /iː/, coral for /ɪ/; word-based quiz classes correctly handle shuffled options.",
+    "navigation": "All six section-to-section button routes passed.",
+    "layout": {
+      "method": "Font measurements and responsive sizing constraints, not a browser render",
+      "desktop": [
+        {
+          "font": "DejaVu Sans",
+          "viewport": 900,
+          "text_width": 540.8,
+          "column_width": 584,
+          "spare": 43.2
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 1024,
+          "text_width": 553.8,
+          "column_width": 680.0,
+          "spare": 126.2
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 1280,
+          "text_width": 636.2,
+          "column_width": 762,
+          "spare": 125.8
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 1440,
+          "text_width": 636.2,
+          "column_width": 762,
+          "spare": 125.8
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 900,
+          "text_width": 501.6,
+          "column_width": 584,
+          "spare": 82.4
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 1024,
+          "text_width": 513.6,
+          "column_width": 680.0,
+          "spare": 166.4
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 1280,
+          "text_width": 590.1,
+          "column_width": 762,
+          "spare": 171.9
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 1440,
+          "text_width": 590.1,
+          "column_width": 762,
+          "spare": 171.9
+        }
+      ],
+      "mobile": [
+        {
+          "font": "DejaVu Sans",
+          "viewport": 320,
+          "cta_text_space": 89.0,
+          "longest_word": 86.6,
+          "mascot_width": 280,
+          "heading_span_width": 265.6
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 360,
+          "cta_text_space": 109.0,
+          "longest_word": 86.6,
+          "mascot_width": 280,
+          "heading_span_width": 265.6
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 375,
+          "cta_text_space": 116.5,
+          "longest_word": 86.6,
+          "mascot_width": 280,
+          "heading_span_width": 265.6
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 390,
+          "cta_text_space": 124.0,
+          "longest_word": 86.6,
+          "mascot_width": 280,
+          "heading_span_width": 273.4
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 430,
+          "cta_text_space": 144.0,
+          "longest_word": 86.6,
+          "mascot_width": 280,
+          "heading_span_width": 301.4
+        },
+        {
+          "font": "DejaVu Sans",
+          "viewport": 620,
+          "cta_text_space": 235.0,
+          "longest_word": 86.6,
+          "mascot_width": 280,
+          "heading_span_width": 383.7
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 320,
+          "cta_text_space": 89.0,
+          "longest_word": 77.6,
+          "mascot_width": 280,
+          "heading_span_width": 229.7
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 360,
+          "cta_text_space": 109.0,
+          "longest_word": 77.6,
+          "mascot_width": 280,
+          "heading_span_width": 229.7
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 375,
+          "cta_text_space": 116.5,
+          "longest_word": 77.6,
+          "mascot_width": 280,
+          "heading_span_width": 229.7
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 390,
+          "cta_text_space": 124.0,
+          "longest_word": 77.6,
+          "mascot_width": 280,
+          "heading_span_width": 236.4
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 430,
+          "cta_text_space": 144.0,
+          "longest_word": 77.6,
+          "mascot_width": 280,
+          "heading_span_width": 260.7
+        },
+        {
+          "font": "Noto Sans",
+          "viewport": 620,
+          "cta_text_space": 235.0,
+          "longest_word": 77.6,
+          "mascot_width": 280,
+          "heading_span_width": 331.8
+        }
+      ],
+      "normal_long_vowel_text_contrast": {
+        "light": 6.6296323434055555,
+        "dark": 8.517263463159699
+      }
+    },
+    "regressions": "12000 deterministic rounds, all recordings and word choices, both activities, introduction playback, audio cancellation, retained rounds, score/error handling, theme preference and sprite clipping passed.",
+    "assets": "Local links, SVG syntax, static ID uniqueness and original audio/data/artwork integrity passed.",
+    "visual_browser_preview": "Local-file navigation blocked by cloud-browser URL policy; no rendered browser preview performed.",
+    "changed_files": [
+      "index.html",
+      "js/app.js",
+      "css/styles.css",
+      "css/theme.css",
+      "css/intro.css",
+      "assets/images/mouth-i.svg",
+      "assets/images/dog-with-lead.png",
+      "README.md",
+      "source/verification.json"
+    ]
   }
 }

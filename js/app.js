@@ -5,36 +5,23 @@
   if (!data || !window.SoundPairsGame) return;
   const game = new window.SoundPairsGame.ListeningGame(data.pairs);
   const words = new Map(data.pairs.flatMap(pair => pair.words.map(word => [word.id, word])));
+  const wordTones = new Map(data.pairs.flatMap(pair => pair.words.map((word, index) => [word.id, index ? 'tone-short' : 'tone-long'])));
   const selectedVersions = Object.create(null);
   const $ = id => document.getElementById(id);
-  let mode = 'practice';
+  const modes = ['intro', 'practice', 'quiz'];
+  let mode = 'intro';
   let noticeTimeout;
+  let artClipId = 0;
 
   function icon(name, className = '') {
     return `<svg class="icon ${className}" aria-hidden="true"><use href="#icon-${name}"/></svg>`;
   }
 
-  let artClipId = 0;
-
   function art(wordId, className = 'word-art') {
     const word = words.get(wordId);
     const cell = data.art.cells[word.artIndex];
     const clipId = `art-clip-${++artClipId}`;
-
-    return `<span class="${className}" aria-hidden="true">
-      <svg viewBox="${cell.x} ${cell.y} ${cell.width} ${cell.height}"
-           focusable="false">
-        <defs>
-          <clipPath id="${clipId}" clipPathUnits="userSpaceOnUse">
-            <rect x="${cell.x}" y="${cell.y}"
-                  width="${cell.width}" height="${cell.height}"/>
-          </clipPath>
-        </defs>
-        <image href="${data.art.file}"
-               width="${data.art.width}" height="${data.art.height}"
-               clip-path="url(#${clipId})"/>
-      </svg>
-    </span>`;
+    return `<span class="${className}" aria-hidden="true"><svg viewBox="${cell.x} ${cell.y} ${cell.width} ${cell.height}" focusable="false"><defs><clipPath id="${clipId}" clipPathUnits="userSpaceOnUse"><rect x="${cell.x}" y="${cell.y}" width="${cell.width}" height="${cell.height}"/></clipPath></defs><image href="${data.art.file}" width="${data.art.width}" height="${data.art.height}" clip-path="url(#${clipId})"/></svg></span>`;
   }
 
   function notify(message) {
@@ -147,22 +134,39 @@
     });
   }
 
-  function playPracticeWord(wordId) {
+  function renderIntroPair() {
+    $('intro-pair').innerHTML = ['beach', 'bitch'].map((wordId, index) => {
+      const word = words.get(wordId);
+      return `<button id="intro-word-${wordId}" class="word-play ${index ? 'tone-short' : 'tone-long'}" type="button" data-intro-word="${wordId}" aria-label="Play ${word.word}" aria-pressed="false">` +
+        art(wordId) + `<span class="word-caption"><span class="word-label">${word.word}</span><span class="word-ipa">${word.ipa}</span></span>` +
+        icon('speaker', 'word-speaker') + '</button>';
+    }).join('');
+    $('intro-pair').addEventListener('click', event => {
+      const button = event.target.closest('[data-intro-word]');
+      if (!button) return;
+      const word = words.get(button.dataset.introWord);
+      const other = words.get(word.id === 'beach' ? 'bitch' : 'beach');
+      const recording = word.recordings.find(item => other.recordings.some(candidate => candidate.speaker === item.speaker)) || word.recordings[0];
+      playPracticeWord(word.id, button, recording);
+    });
+  }
+
+  function playPracticeWord(wordId, buttonOverride = null, recordingOverride = null) {
     const word = words.get(wordId);
     const index = selectedVersions[wordId] || 0;
-    const button = $(`word-${wordId}`);
+    const button = buttonOverride || $(`word-${wordId}`);
     playback.stop();
     button.classList.add('is-loading');
     const clear = () => {
       button.classList.remove('is-loading', 'is-playing');
       button.setAttribute('aria-pressed', 'false');
     };
-    playback.play(word.recordings[index], {
+    playback.play(recordingOverride || word.recordings[index], {
       onStart() {
         button.classList.remove('is-loading');
         button.classList.add('is-playing');
         button.setAttribute('aria-pressed', 'true');
-        $('playback-announcement').textContent = `Playing ${word.word}, recording ${index + 1} of ${word.recordings.length}.`;
+        $('playback-announcement').textContent = recordingOverride ? `Playing ${word.word}.` : `Playing ${word.word}, recording ${index + 1} of ${word.recordings.length}.`;
       },
       onStop: clear,
     });
@@ -184,7 +188,7 @@
     $('compare-word').removeAttribute('aria-busy');
     $('quiz-hint').textContent = 'Listen first. You can replay as often as you like.';
     $('quiz-choices').innerHTML = round.choices.map((word, index) =>
-      `<button class="answer-button" type="button" data-answer="${word.id}" disabled aria-label="${word.word}"><span class="answer-key" aria-hidden="true">${index + 1}</span>` +
+      `<button class="answer-button ${wordTones.get(word.id)}" type="button" data-answer="${word.id}" disabled aria-label="${word.word}"><span class="answer-key" aria-hidden="true">${index + 1}</span>` +
       art(word.id) + `<span class="word-label">${word.word}</span><span class="word-ipa">${word.ipa}</span><span class="answer-result" aria-hidden="true"></span></button>`
     ).join('');
     $('quiz-feedback').className = 'quiz-feedback';
@@ -301,11 +305,11 @@
   }
 
   function setMode(next, updateHash = true, focus = false) {
-    if (!['practice', 'quiz'].includes(next)) next = 'practice';
+    if (!modes.includes(next)) next = 'intro';
     playback.stop();
     mode = next;
     document.body.classList.toggle('quiz-active', mode === 'quiz');
-    for (const name of ['practice', 'quiz']) {
+    for (const name of modes) {
       $(name).hidden = name !== mode;
       const tab = $(`tab-${name}`);
       tab.classList.toggle('is-active', name === mode);
@@ -321,15 +325,26 @@
   }
 
   document.querySelectorAll('[data-art]').forEach(node => { node.innerHTML = art(node.dataset.art, 'hero-art'); });
+  renderIntroPair();
   renderPractice();
   document.querySelectorAll('[data-mode]').forEach(tab => {
     tab.addEventListener('click', () => setMode(tab.dataset.mode));
     tab.addEventListener('keydown', event => {
       if (['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) {
         event.preventDefault();
-        const target = event.key === 'Home' ? 'practice' : event.key === 'End' ? 'quiz' : mode === 'practice' ? 'quiz' : 'practice';
+        const index = modes.indexOf(tab.dataset.mode);
+        const step = event.key === 'ArrowRight' ? 1 : -1;
+        const target = event.key === 'Home' ? modes[0] : event.key === 'End' ? modes[modes.length - 1] : modes[(index + step + modes.length) % modes.length];
         setMode(target, true, true);
       }
+    });
+  });
+  document.querySelectorAll('[data-go]').forEach(button => {
+    button.addEventListener('click', () => {
+      const target = button.dataset.go;
+      setMode(target);
+      $(target === 'quiz' ? 'quiz-play' : `tab-${target}`).focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: 'auto' });
     });
   });
   $('try-game').addEventListener('click', () => {
@@ -370,5 +385,5 @@
     }
   });
 
-  setMode(window.location.hash.slice(1) || 'practice', false);
+  setMode(window.location.hash.slice(1) || 'intro', false);
 })();

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 25 275 230" role="img" aria-labelledby="title desc">
+  <title id="title">Tongue position for /ɪ/</title>
+  <desc id="desc">A simplified side view facing left. The coloured tongue body is slightly lower and farther back. The lips are unrounded.</desc>
+  <g stroke="#252b43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M224 238 V215 C196 211 187 198 187 181 V170 L177 165 Q170 161 181 156 L187 154 L177 147 Q171 143 177 138 L196 115 C192 88 199 65 220 54 C246 39 282 44 302 68 C325 93 327 136 314 165 C309 178 295 192 286 199 V238" fill="#f8dfbe"/>
+    <path d="M200 88 C195 56 230 38 258 45 C290 45 311 67 317 91 C295 80 286 71 275 66 C274 81 264 83 256 67 C250 84 235 82 227 68 Q218 85 200 88Z" fill="#b9acd8"/>
+    <path d="M187 157 L196 146 C215 127 251 120 274 137 C286 147 287 168 284 184 L283 234 H252 L250 197 C230 186 205 193 190 180 L187 172Z" fill="#fff9ef" stroke-width="3"/>
+    <path d="M195 176 C208 175 220 161 237 159 C256 156 270 167 273 185 L270 234 H254 L252 201 C238 194 217 192 203 184 Q196 182 195 176Z" fill="#ee9b87" stroke="#a85252" stroke-width="3.5"/>
+    <path d="M199 145 L200 155 L206 153 L205 140 M194 174 L200 178 L202 171 L196 169" fill="#fff" stroke-width="2.5"/>
+    <path d="M205 94 Q211 91 217 94" fill="none" stroke-width="3"/>
+    <circle cx="208" cy="104" r="3.8" fill="#252b43" stroke="none"/>
+    <path d="M302 112 Q315 107 311 124 Q307 133 302 128" fill="none" stroke-width="3"/>
+    <path d="M215 227 L224 233 L236 228 L248 238" fill="none" stroke-width="3" opacity=".4"/>
+  </g>
+  <g fill="none" stroke="#a85252" stroke-width="4" stroke-linecap="round">
+    <path d="M153 145 Q143 157 153 169"/>
+    <path d="M136 136 Q120 157 136 178" opacity=".55"/>
+  </g>
+  <path d="M335 62 L338 70 L346 73 L338 76 L335 84 L332 76 L324 73 L332 70Z" fill="#ee9b87"/>
+  <circle cx="113" cy="83" r="4" fill="#ee9b87"/>
+</svg>
