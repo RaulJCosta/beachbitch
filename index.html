@@ -31,6 +31,7 @@
     <symbol id="icon-cross" viewBox="0 0 24 24"><path class="stroke" d="m7 7 10 10M17 7 7 17"/></symbol>
     <symbol id="icon-search" viewBox="0 0 24 24"><circle class="stroke" cx="10.5" cy="10.5" r="6.5"/><path class="stroke" d="m16 16 4 4"/></symbol>
     <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 1 2.8 7.8L23 12l-8.2 3.2L12 23l-2.8-7.8L1 12l8.2-3.2L12 1Z"/></symbol>
+    <symbol id="icon-message-question" viewBox="0 0 24 24"><path class="stroke" d="M12 3C7 3 3 7 3 12s4 9 9 9c1.5 0 3-.4 4.3-1.1L21 21l-1.1-4.7C20.6 15 21 13.5 21 12c0-5-4-9-9-9Z"/><path class="stroke" d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.7-2.5 2-2.5 3.5"/><circle cx="12" cy="16.5" r="1.1"/></symbol>
   </svg>
 
   <header class="site-header shell">
@@ -45,12 +46,14 @@
   <main id="main" class="shell">
     <nav class="mode-nav" aria-label="Listening activities">
       <div class="mode-tabs" role="tablist" aria-label="Activity mode">
-        <button id="tab-intro" class="mode-tab is-active" role="tab" aria-selected="true" aria-controls="intro" data-mode="intro" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-info"/></svg>Start here</button>
+        <button id="tab-intro" class="mode-tab is-active" role="tab" aria-selected="true" aria-controls="intro" data-mode="intro" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#icon-info"/></svg>What's the difference?
+        </button>
         <button id="tab-practice" class="mode-tab" role="tab" aria-selected="false" aria-controls="practice" tabindex="-1" data-mode="practice" type="button">
-          <svg class="icon" aria-hidden="true"><use href="#icon-speaker"/></svg>Listen &amp; learn
+          <svg class="icon" aria-hidden="true"><use href="#icon-speaker"/></svg>Listen!
         </button>
         <button id="tab-quiz" class="mode-tab" role="tab" aria-selected="false" aria-controls="quiz" tabindex="-1" data-mode="quiz" type="button">
-          <svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg>Test your hearing
+          <svg class="icon" aria-hidden="true"><use href="#icon-message-question"/></svg>Can you tell?
         </button>
         <button id="tab-speak" class="mode-tab mode-tab-unavailable" role="tab" aria-selected="false" aria-disabled="true" tabindex="-1" type="button" disabled title="Speak yourself — under construction">
           <span class="mode-tab-label"><svg class="icon" aria-hidden="true"><use href="#icon-microphone"/></svg><span>Speak yourself</span></span>
@@ -113,7 +116,7 @@
         <div id="intro-pair" class="intro-pair" role="group" aria-label="Compare beach and bitch"></div>
         <div class="intro-next" aria-label="Choose your next step">
           <button class="intro-cta intro-cta-listen" data-go="practice" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-speaker"/></svg><span>Listen to other pairs</span><svg class="icon cta-arrow" aria-hidden="true"><use href="#icon-next"/></svg></button>
-          <button class="intro-cta intro-cta-test" data-go="quiz" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg><span>Test your hearing</span><svg class="icon cta-arrow" aria-hidden="true"><use href="#icon-next"/></svg></button>
+          <button class="intro-cta intro-cta-test" data-go="quiz" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-message-question"/></svg><span>Test your hearing</span><svg class="icon cta-arrow" aria-hidden="true"><use href="#icon-next"/></svg></button>
         </div>
         <p class="intro-reassurance">Real voices. Go at your own pace.</p>
       </section>
@@ -144,7 +147,7 @@
       <p id="empty-search" class="empty-state" hidden>No pair found. Try “beach”, “bitch”, or another word from the list.</p>
       <div class="practice-bottom"><p>Ready to trust your ears?</p><div class="section-links" role="group" aria-label="Continue from the listening library">
         <button class="intro-cta intro-cta-listen" data-go="intro" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-info"/></svg><span>Back to the explanation</span></button>
-        <button id="try-game" class="intro-cta intro-cta-test" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg><span>Test your hearing</span></button>
+        <button id="try-game" class="intro-cta intro-cta-test" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-message-question"/></svg><span>Test your hearing</span></button>
       </div></div>
     </section>
 
